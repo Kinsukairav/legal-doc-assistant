@@ -50,8 +50,9 @@ def test_prepare_annotation_creates_templates_from_synthetic_fixtures(tmp_path: 
         assert clauses_data["doc_type"] == expected_type
         assert len(clauses_data["clauses"]) == 15
         for clause in clauses_data["clauses"]:
-            assert set(clause.keys()) == {"id", "number", "text", "tags"}
+            assert set(clause.keys()) == {"id", "number", "text", "tags", "annotated"}
             assert clause["tags"] == []
+            assert clause["annotated"] is False
 
         qa_data = json.loads((gold_dir / f"{doc_id}.qa.json").read_text(encoding="utf-8"))
         assert qa_data == {
@@ -151,9 +152,10 @@ def test_corpus_stats_counts_and_flags_unannotated(tmp_path: Path) -> None:
                 "doc_id": "rent_01",
                 "doc_type": "rental_agreement",
                 "clauses": [
-                    {"id": "c1", "number": "1", "text": "Pay by 5th.", "tags": ["obligation", "deadline"]},
-                    {"id": "c2", "number": "2", "text": "Late fee applies.", "tags": ["penalty"]},
-                    {"id": "c3", "number": "3", "text": "Definitions.", "tags": []},
+                    {"id": "c1", "number": "1", "text": "Pay by 5th.", "tags": ["obligation", "deadline"], "annotated": True},
+                    {"id": "c2", "number": "2", "text": "Late fee applies.", "tags": ["penalty"], "annotated": True},
+                    {"id": "c3", "number": "3", "text": "Definitions.", "tags": [], "annotated": True},
+                    {"id": "c4", "number": "4", "text": "Pending review.", "tags": [], "annotated": False},
                 ],
             }
         ),
@@ -165,10 +167,10 @@ def test_corpus_stats_counts_and_flags_unannotated(tmp_path: Path) -> None:
                 "doc_id": "gov_01",
                 "doc_type": "government_notice",
                 "clauses": [
-                    {"id": "c1", "number": "1", "text": "Clause A.", "tags": []},
-                    {"id": "c2", "number": "2", "text": "Clause B.", "tags": []},
-                    {"id": "c3", "number": "3", "text": "Clause C.", "tags": []},
-                    {"id": "c4", "number": "4", "text": "Clause D.", "tags": []},
+                    {"id": "c1", "number": "1", "text": "Clause A.", "tags": [], "annotated": False},
+                    {"id": "c2", "number": "2", "text": "Clause B.", "tags": [], "annotated": False},
+                    {"id": "c3", "number": "3", "text": "Clause C.", "tags": [], "annotated": False},
+                    {"id": "c4", "number": "4", "text": "Clause D.", "tags": [], "annotated": False},
                 ],
             }
         ),
@@ -176,13 +178,13 @@ def test_corpus_stats_counts_and_flags_unannotated(tmp_path: Path) -> None:
     )
 
     stats = compute_corpus_stats(gold_dir=gold_dir)
-    assert stats.total_clauses == 7
-    assert stats.total_annotated_clauses == 2
+    assert stats.total_clauses == 8
+    assert stats.total_annotated_clauses == 3
     assert stats.tag_counts == {"obligation": 1, "right": 0, "deadline": 1, "penalty": 1}
     assert stats.unannotated_docs == ["gov_01"]
 
     report_text = format_stats_report(stats)
-    assert "rent_01 (rental_agreement): 2/3 annotated" in report_text
+    assert "rent_01 (rental_agreement): 3/4 annotated" in report_text
     assert "gov_01 (government_notice): 0/4 annotated" in report_text
     assert "FLAG" in report_text
     assert "FLAGGED (zero annotated clauses): gov_01" in report_text
@@ -194,7 +196,7 @@ def test_corpus_stats_counts_and_flags_unannotated(tmp_path: Path) -> None:
         text=True,
         check=True,
     )
-    assert "Documents: 2 | Clauses: 7 | Annotated: 2" in proc.stdout
+    assert "Documents: 2 | Clauses: 8 | Annotated: 3" in proc.stdout
     assert "gov_01" in proc.stdout
 
 

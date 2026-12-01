@@ -45,17 +45,23 @@ class PrepareReport:
 
 
 def _has_clause_annotations(path: Path) -> bool:
-    """Return True if an existing clauses JSON contains any non-empty tags."""
+    """Return True if an existing clauses JSON contains any tags or reviewed flags."""
     if not path.is_file():
         return False
     try:
         payload = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         return True  # Preserve unreadable/manually-edited file rather than overwriting.
+    if payload.get("annotated") is True:
+        return True
     clauses = payload.get("clauses", [])
     if not isinstance(clauses, list):
         return True
-    return any(bool(clause.get("tags")) for clause in clauses if isinstance(clause, dict))
+    return any(
+        bool(clause.get("tags")) or clause.get("annotated") is True
+        for clause in clauses
+        if isinstance(clause, dict)
+    )
 
 
 def _has_qa_annotations(path: Path) -> bool:
@@ -148,6 +154,7 @@ def prepare_annotations(
                         "number": clause.number,
                         "text": clause.text,
                         "tags": [],
+                        "annotated": False,
                     }
                     for clause in clauses
                 ],

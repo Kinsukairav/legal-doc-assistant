@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-12-01T07:30:18.420228+00:00",
+  "git_commit": "b4882ee",
+  "n_docs": 0,
+  "n_questions": 0,
+  "is_complete_corpus": false,
+  "partial": true,
+  "partial_reason": "fewer than 4 documents with gold QA (0 found); no answerable gold questions found",
+  "per_doc": {},
+  "overall": {
+    "tfidf": {
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "mrr": 0.0
+    },
+    "bm25": {
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "mrr": 0.0
+    }
+  }
+}

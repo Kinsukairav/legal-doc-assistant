@@ -60,7 +60,7 @@ Languages: **English, Hindi, Punjabi**. Every output carries a disclaimer:
 - [x] **Step 0** — Scaffold + conda env + repo
 - [x] **Step 1** — Extraction / cleaning / segmentation / doc-type
 - [x] **Step 2** — Corpus manifest + annotation tool
-- [ ] **Step 3** — Classical baselines (TF-IDF+LR, TextRank, BM25)
+- [x] **Step 3** — Classical baselines (TF-IDF+LR, TextRank, BM25)
 - [ ] **Step 4** — BiLSTM + XLM-R tagging (grouped CV)
 - [ ] **Step 5** — Gemini layer (field extraction + summaries)
 - [ ] **Step 6** — Hybrid RAG Q&A
@@ -89,6 +89,41 @@ Languages: **English, Hindi, Punjabi**. Every output carries a disclaimer:
 ---
 
 ## 4 · LOG
+
+### 2026-12-01 — Step 3: Classical baselines and evaluation utilities
+
+**Step 0 pre-check (`corpus_stats` on real `data/gold/`):**
+- `python -m scripts.corpus_stats` output: `No *.clauses.json files found.` (`0` documents, `0` clauses, `0` annotated clauses, `obligation=0, right=0, deadline=0, penalty=0`).
+- Synced `README.md` status table for Steps 1–2 in commit `b4882ee` (`Fix: sync Step 1-2 status`).
+
+**What was built:**
+- Extended annotation schema consistency across `scripts/prepare_annotation.py`, `tools/annotate.html`, `scripts/corpus_stats.py`, and `docs/annotation_guidelines.md`: added an explicit per-clause `"annotated": bool` flag (`false` on template generation, set `true` via tag selection or `[0] No tags apply` in `tools/annotate.html`, plus top-level `"annotated": true` support) so reviewed negative clauses (`tags: []`) are cleanly distinguished from unannotated clauses.
+- `src/legalassist/evaluation/data.py`: `load_gold_clauses`, `load_all_clauses`, `load_gold_qa`, `load_reference_summary`, `load_cleaned_document_text`, `doc_type_from_id`, deterministic `grouped_folds(doc_ids, n_folds=4)` (holding out the `i`-th doc of each type when 4 per type exist and handling smaller corpora gracefully), and JSON/git metadata helpers.
+- `src/legalassist/evaluation/metrics.py`: multi-label `tagging_metrics` (per-tag precision/recall/F1/support, macro-F1, micro-F1), `retrieval_metrics` (`hit@1`, `hit@3`, `hit@5`, `mrr`), `rouge_l` (`rouge-score`), and `readability` (`textstat`: `flesch_reading_ease`, `fk_grade`).
+- `src/legalassist/tagging/classical.py` & `scripts/run_tagging_baseline.py`: classical preprocessing (lowercase, stopword removal via NLTK with sklearn fallback, optional Porter stemming), TF-IDF (word 1–2 grams) + `OneVsRestClassifier(LogisticRegression(class_weight="balanced"))` (`build_model`, `fit`, `predict_proba`, `predict` at `0.5`), and 4-fold grouped CV runner writing `results/tagging_tfidf_lr.json`.
+- `src/legalassist/qa/baselines.py` & `scripts/run_retrieval_baseline.py`: `TfidfRetriever` and `BM25Retriever` (`retrieve(query, k)` + `top1_answer(query)`) and evaluation runner writing `results/retrieval_baselines.json`.
+- `src/legalassist/summarization/textrank.py` & `scripts/run_textrank_baseline.py`: pure-NumPy TextRank extractive summarizer (TF-IDF sentence vectors, cosine graph, power-iteration PageRank with damping `0.85`, 200-word budget in original sentence order) and runner writing `results/summarization_textrank.json`.
+- Synthetic unit tests in `tests/test_evaluation.py` and `tests/test_baselines.py`, plus updated schema test in `tests/test_annotation_tooling.py` (35 total tests passing).
+
+**How to run:**
+```powershell
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output pytest "tests" -v
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output python -m scripts.run_tagging_baseline
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output python -m scripts.run_retrieval_baseline
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output python -m scripts.run_textrank_baseline
+```
+
+**Results on current `data/gold/` (partial run — 0 documents collected yet):**
+- `results/tagging_tfidf_lr.json`: `n_docs=0`, `n_clauses=0`, `is_complete_corpus=false`, `partial=true` (`fewer than 4 annotated docs (0 found); tags with fewer than 5 positive examples: obligation=0, right=0, deadline=0, penalty=0`), `macro_f1=0.0`, `micro_f1=0.0`.
+- `results/retrieval_baselines.json`: `n_docs=0`, `n_questions=0`, `is_complete_corpus=false`, `partial=true` (`fewer than 4 documents with gold QA (0 found); no answerable gold questions found`), `tfidf` & `bm25` `hit@1/3/5=0.0`, `mrr=0.0`.
+- `results/summarization_textrank.json`: `n_docs=0`, `word_budget=200`, `is_complete_corpus=false`, `partial=true` (`fewer than 4 documents with reference summaries (0 found)`), `rouge_l=0.0`, `source_fk_grade=0.0`, `summary_fk_grade=0.0`.
+
+**Known limitations:**
+- Real corpus documents (`rent_01..04`, `tos_01..04`, `gov_01..04`) are not collected/annotated yet, so `results/*.json` currently reflect empty-gold partial runs (`0` documents); re-run the three scripts once gold annotations are populated.
+- `run_tagging_baseline.py` skips any CV fold with empty train or val split when `< 2` docs are annotated.
+
+**Next step:**
+- Collect & annotate the 12 gold documents and re-run the Step 3 baseline scripts for real numbers, then proceed to Step 4 (BiLSTM + XLM-R tagging with grouped CV).
 
 ### 2026-11-25 — Step 2: Corpus manifest & annotation tooling
 

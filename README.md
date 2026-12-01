@@ -57,7 +57,7 @@ See [project.md](project.md) for the full spec, checklist, and log.
 | 0 | Scaffold + env + repo | ✅ |
 | 1 | Extraction / cleaning / segmentation | ✅ |
 | 2 | Corpus manifest + annotation tool | ✅ |
-| 3 | Classical baselines | ⬜ |
+| 3 | Classical baselines | ✅ |
 | 4 | BiLSTM + XLM-R tagging | ⬜ |
 | 5 | Gemini layer (fields + summaries) | ⬜ |
 | 6 | Hybrid RAG Q&A | ⬜ |

@@ -61,14 +61,17 @@ def compute_corpus_stats(gold_dir: Path = DATA_GOLD) -> CorpusStats:
         payload = json.loads(path.read_text(encoding="utf-8"))
         doc_id = str(payload.get("doc_id") or path.name.removesuffix(".clauses.json"))
         doc_type = str(payload.get("doc_type") or "unknown")
+        file_annotated = payload.get("annotated") is True
         clauses = payload.get("clauses", [])
 
         doc_tag_counts: Counter[str] = Counter({tag: 0 for tag in KNOWN_TAGS})
         annotated_count = 0
 
         for clause in clauses:
-            tags = clause.get("tags", []) if isinstance(clause, dict) else []
-            if tags:
+            if not isinstance(clause, dict):
+                continue
+            tags = clause.get("tags", [])
+            if file_annotated or clause.get("annotated") is True or bool(tags):
                 annotated_count += 1
             for tag in tags:
                 doc_tag_counts[tag] += 1

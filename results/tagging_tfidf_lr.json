@@ -1,0 +1,47 @@
+{
+  "model": "tfidf_logreg",
+  "timestamp": "2026-12-01T07:29:59.485663+00:00",
+  "git_commit": "b4882ee",
+  "n_docs": 0,
+  "n_clauses": 0,
+  "per_tag_positives": {
+    "obligation": 0,
+    "right": 0,
+    "deadline": 0,
+    "penalty": 0
+  },
+  "is_complete_corpus": false,
+  "partial": true,
+  "partial_reason": "fewer than 4 annotated docs (0 found); tags with fewer than 5 positive examples: obligation=0, right=0, deadline=0, penalty=0",
+  "per_fold": [],
+  "mean_metrics": {
+    "per_tag": {
+      "obligation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "total_support": 0
+      },
+      "right": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "total_support": 0
+      },
+      "deadline": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "total_support": 0
+      },
+      "penalty": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "total_support": 0
+      }
+    },
+    "macro_f1": 0.0,
+    "micro_f1": 0.0
+  }
+}
