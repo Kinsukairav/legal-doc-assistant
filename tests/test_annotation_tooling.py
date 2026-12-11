@@ -209,22 +209,32 @@ def test_corpus_stats_empty_dir(tmp_path: Path) -> None:
 
 
 def test_manifest_guidelines_and_self_contained_annotator() -> None:
-    """Verify manifest header, guidelines tags, and offline HTML annotator."""
+    """Verify manifest header and rows, guidelines tags, and offline HTML annotator."""
     manifest_path = REPO_ROOT / "data" / "manifest.csv"
     with manifest_path.open("r", encoding="utf-8", newline="") as f:
         rows = list(csv.reader(f))
-    assert rows == [
-        [
-            "doc_id",
-            "doc_type",
-            "title",
-            "source_url",
-            "license_or_terms_note",
-            "language",
-            "pages",
-            "notes",
-        ]
+    expected_header = [
+        "doc_id",
+        "doc_type",
+        "title",
+        "source_url",
+        "license_or_terms_note",
+        "language",
+        "pages",
+        "notes",
     ]
+    assert rows[0] == expected_header
+    expected_ids = {
+        f"{prefix}_{i:02d}"
+        for prefix in ("rent", "tos", "gov")
+        for i in range(1, 5)
+    }
+    data_rows = rows[1:]
+    assert {r[0] for r in data_rows} == expected_ids
+    for row in data_rows:
+        assert len(row) == len(expected_header)
+        assert row[1] in {"rental_agreement", "terms_of_service", "government_notice"}
+        assert row[2].strip() and row[3].startswith("http") and row[4].strip()
 
     guidelines = (REPO_ROOT / "docs" / "annotation_guidelines.md").read_text(encoding="utf-8")
     for tag in ("obligation", "right", "deadline", "penalty"):

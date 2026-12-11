@@ -1,0 +1,307 @@
+{
+  "doc_id": "rent_02",
+  "doc_type": "rental_agreement",
+  "clauses": [
+    {
+      "id": "c1",
+      "number": null,
+      "text": "Residential rental agreement no more than 5 years Residential Tenancies Act 1997 Section 26(1) Residential Tenancies Regulations 2021 Regulation 10(1)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c2",
+      "number": null,
+      "text": "This is your residential rental agreement. It is a binding contract under the Residential Tenancies Act 1997 (the Act).",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c3",
+      "number": null,
+      "text": "Parts A, B, C and E are the terms of your agreement. Part D is a summary of your rights and obligations.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c4",
+      "number": null,
+      "text": "Do not sign this agreement if there is anything in it that you do not understand.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c5",
+      "number": null,
+      "text": "Please refer to Renters Guide for details about your rights and responsibility.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c6",
+      "number": null,
+      "text": "For further information, visit the renting section of the Consumer Affairs Victoria (CAV) website at www.consumer.vic.gov.au/renting or call 1300 558 181.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c7",
+      "number": "Part A",
+      "text": "Part A - Basic terms\n\nThis agreement is between the residential rental provider (rental provider) and the renter(s) listed on this form.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c8",
+      "number": "1",
+      "text": "1 Date of agreement\n\nThis is the date the agreement is signed.\n\nIf the agreement is signed by the parties on different days, the date of the agreement is the date the last person signs the agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c9",
+      "number": "2",
+      "text": "2 Premises let by the rental provider\n\nAddress of premises\n\nPostcode",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c10",
+      "number": "3",
+      "text": "3 Rental provider details\n\nFull name(s) or\n\nCompany name\n\nACN (if applicable)\n\n(Please fill out details below where no agent is acting for the rental provider)\n\nAddress | Postcode\n\nPhone number\n\nEmail address\n\nRental provider's agent's details (if applicable)\n\nFull name\n\nAddress | Postcode\n\nPhone number\n\nACN (if applicable)\n\nEmail address\n\nNote: The rental provider must notify the renter within 7 days if any of this information changes.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c11",
+      "number": "4",
+      "text": "4 Renter details\n\nEach renter that is a party to the agreement must provide their details here.\n\nFull name of renter 1\n\nCurrent address | Postcode\n\nPhone number\n\nEmail address\n\nFull name of renter 2\n\nCurrent address | Postcode\n\nPhone number\n\nEmail address\n\nFull name of renter 3\n\nCurrent address | Postcode\n\nPhone number\n\n\\\n\nEmail address\n\nFull name of renter 4\n\nCurrent address | Postcode\n\nPhone number\n\nEmail address\n\nNote: If there are more than four renters, include details on an extra page.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c12",
+      "number": "5",
+      "text": "5 Length of the agreement\n\nFixed term agreement | Start date | (this is the date the agreement starts and you may move in)\n\nz\n\nEnd date\n\nPeriodic agreement (monthly) | Start date\n\nNote: A periodic (e.g. month by month) rental agreement will be formed at the end of the fixed term agreement if the renter and rental provider do not sign a new fixed term agreement and the renter stays in the property.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c13",
+      "number": "6",
+      "text": "6 Rent\n\nRent amount ($)\n\n(payable in advance)\n\nTo be paid per | week | fortnight | calendar month\n\nDay rent is to be paid (e.g. each Thursday or the 11th of each month)\n\nDate first rent payment due",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c14",
+      "number": "7",
+      "text": "7 Bond\n\nThe renter has been asked to pay the bond specified below.\n\nThe maximum bond is 1 months' rent (unless the rent is more than $900 per week). In some cases, the rental provider may ask the Victorian Civil and Administrative Tribunal (VCAT) to increase this limit.\n\nThe rental provider or their agent must lodge the bond with the Residential Tenancies Bond Authority (RTBA) within 10 business days after receiving payment. The RTBA will send the renter a receipt for the bond.\n\nIf the renter does not receive a receipt within 15 business days of paying the bond, they can email the RTBA at rtba@dgs.vic.gov.au, or call the RTBA at 1300 13 71 64.\n\nBond amount ($)\n\nDate bond payment due",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c15",
+      "number": "Part B",
+      "text": "Part B - Standard terms",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c16",
+      "number": "8",
+      "text": "8 Rental provider's preferred method of rent payment\n\nThe rental provider must permit a fee-free method (other than the renter's own bank fees) payment and must allow the renter to use Centrepay or another form of electronic funds transfer.\n\nThe renter is entitled to receive a receipt from the rental provider confirming payment of rent.\n\n(Rental provider to tick available methods of rent payment)\n\ndirect debit | bank deposit | cash | cheque or money order | BPAY\n\nother electronic form of payment, including Centrepay\n\nPayment details (if applicable)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c17",
+      "number": "9",
+      "text": "9 Service of notices and other documents by electronic methods\n\nElectronic service of documents must be in accordance with the requirements of the Electronic Transactions (Victoria) Act 2000.\n\nJust because someone responds to an email or other electronic communications, does not mean they have consented to the service of notices and other documents by electronic methods.\n\nThe renter and rental provider must notify the other party in writing if they no longer wish to receive notices or other documents by electronic methods.\n\nThe renter and the rental provider must immediately notify the other party in writing if their contact details change.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c18",
+      "number": "9.1",
+      "text": "9.1 Does the rental provider agree to the service of notices and other documents by electronic methods, such as email?\n\nThe rental provider must complete this section before giving the agreement to the renter.\n\n(Rental provider to tick as appropriate)\n\nYes - insert email address, mobile phone number or other electronic contact details\n\nNo",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c19",
+      "number": "9.2",
+      "text": "9.2 Does the renter agree to the service of notices and other documents by electronic methods, such as email?\n\n(Renter to tick as appropriate)\n\nRenter 1 | Yes - insert email address, mobile phone number or other electronic contact details\n\nNo\n\nRenter 2 | Yes - insert email address, mobile phone number or other electronic contact details\n\nNo\n\nRenter 3 | Yes - insert email address, mobile phone number or other electronic contact details\n\nNo\n\nRenter 4 | Yes - insert email address, mobile phone number or other electronic contact details\n\nNo\n\nNote: If there are more than four renters, include details on an extra page.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c20",
+      "number": "10",
+      "text": "10 Urgent repairs\n\nThe rental provider must ensure that the rental property is provided and maintained in good repair.\n\nIf there is a need for an urgent repair, the renter should notify the rental provider in writing.\n\nFor further information on seeking repairs, see Part D below.\n\nDetails of person the renter should contact for an urgent repair (rental provider to insert details).\n\nEmergency contact name\n\nEmergency phone number\n\nEmergency email address",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c21",
+      "number": "11",
+      "text": "11 Professional cleaning\n\nThe rental provider must not require the renter to arrange professional cleaning or cleaning to a professional standard at the end of the tenancy, unless:\n\nProfessional cleaning or cleaning to a professional standard was carried out to the rented premises immediately before the start of the tenancy and the renter was advised that professional cleaning or cleaning to a professional standard had been carried out to those premises immediately before the start of the tenancy; or\n\nProfessional cleaning or cleaning to a professional standard is required to restore the rented premises to the same condition they were in immediately before the start of the tenancy, having regard to the condition report and taking into account fair wear and tear.\n\nThe renter must have all or part of the rented premises professionally cleaned or pay the cost of having all or part of the rented premises professionally cleaned, if professional cleaning becomes required to restore the premises to the condition they were in immediately before the start of the tenancy, having regard to the condition report and taking into account fair wear and tear.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c22",
+      "number": "12",
+      "text": "12 Owners corporation (formerly body corporate)\n\nDo owners corporation rules apply to the premises? (Rental provider to tick as appropriate)\n\nNo | Yes | If yes, the rental provider must attach a copy of the rules to this agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c23",
+      "number": "13",
+      "text": "13 Condition report\n\nThe renter must be given two copies of the condition report (or one emailed copy) on or before the date the renter moves into the rented premises.\n\n(Rental provider to tick as appropriate)\n\nThe condition report has been provided\n\nThe condition report will be provided to the renter on or before the date the agreement starts",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c24",
+      "number": "Part C",
+      "text": "Part C - Safety-related activities\n\nElectrical safety activities\n\nThe rental provider must ensure an electrical safety check is conducted every two years by a licensed or registered electrician of all electrical installations, appliances and fittings provided by a rental provider in the rented premises, and must provide the renter with the date of the most recent safety check, in writing, on request of the renter.\n\nIf an electrical safety check of the rented premises has not been conducted within the last two years at the time the renter occupies the premises, the rental provider must arrange an electrical safety check as soon as practicable.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c25",
+      "number": "15",
+      "text": "15 Gas safety activities\n\nThis safety-related activity only applies if the rented premises contains any appliances, fixtures or fittings which use or supply gas.\n\nThe rental provider must ensure a gas safety check is conducted every two years by a licensed or registered gasfitter of all gas installations and fittings in the rented premises and must provide the renter with the date of the most recent safety check, in writing, on request of the renter.\n\nIf a gas safety check has not been conducted within the last two years at the time the renter occupies the premises, the rental provider must arrange a gas safety check as soon as practicable.\n\n16 [Clause revoked by law]",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c26",
+      "number": "17",
+      "text": "17 Swimming pool barrier safety activities\n\nThese safety-related activities only apply if the rented premises contains a swimming pool.\n\nThe rental provider must ensure that the pool barrier is maintained in good repair.\n\nThe renter must give written notice to the rental provider as soon as practicable after becoming aware that the swimming pool barrier is not in working order.\n\nThe rental provider must arrange for a swimming pool barrier to be immediately repaired or replaced as an urgent repair if they are notified by the renter that it is not in working order.\n\nThe rental provider must provide the renter with a copy of the most recent certificate of swimming pool barrier compliance issued under the Building Act 1993 on the request of the renter.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c27",
+      "number": "18",
+      "text": "18 Relocatable swimming pool safety activities\n\nThese safety-related activities only apply if a relocatable swimming pool is erected, or is intended to be erected, at the rented premises.\n\nThe renter must not put up a relocatable swimming pool without giving written notice to the rental provider before erecting the pool.\n\nThe renter must obtain any necessary approvals before erecting a relocatable swimming pool.\n\nNote: Regulations made under Building Act 1993 apply to any person erecting a relocatable swimming pool.\n\nThis safety-related activity only applies to swimming pools or spas that can hold water deeper than 300 mm.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c28",
+      "number": "19",
+      "text": "19 Bushfire prone area activities\n\nThis safety-related activity only applies if the rented premises is in a bushfire prone area and is required to have a water tank for bushfire safety.\n\nIf the rented premises is in a designated bushfire-prone area under section 192A of the Building Act 1993 and a water tank is required for firefighting purposes, the rental provider must ensure the water tank and any connected infrastructure is maintained in good repair as required.\n\nThe water tank must be full and clean at the commencement of the agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c29",
+      "number": "Part D",
+      "text": "Part D - Rights and obligations\n\nThis is a summary of selected rights and obligations of renters and rental providers under the Residential Tenancies Act 1997 (the Act). Any reference to VCAT refers to the Victorian Civil and Administrative Tribunal.\n\nFor more information, visit www.consumer.vic.gov.au/renting.\n\nUse of the premises\n\nThe renter:\n\nis entitled to quiet enjoyment of the premises. The rental provider may only enter the premises in accordance with the Act.\n\nmust not use the premises for illegal purposes.\n\nmust not cause a nuisance or interfere with the reasonable peace, comfort or privacy of neighbours.\n\nmust avoid damaging the premises and common areas. Common areas include hallways, driveways, gardens and stairwells. Where damage occurs, the renter must notify the rental provider in writing.\n\nmust keep the premises reasonably clean.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c30",
+      "number": "Part D",
+      "text": "Condition of the premises\n\nThe rental provider:\n\nmust ensure that the premises comply with the rental minimum standards, and is vacant and reasonably clean when the renter moves in.\n\nmust maintain the premises in good repair and in a fit condition for occupation.\n\nagrees to do all the safety-related maintenance and repair activities set out in Part C of the agreement.\n\nThe renter:\n\nmust follow all safety-related activities set out in\nPart C of the agreement and not remove, deactivate or interfere with safety devices on the premises.\n\nModifications\n\nThe renter:\n\nmay make some modifications without seeking consent. These modifications are listed on the Consumer Affairs website.\n\nmust seek the rental provider's consent before installing any other fixtures or additions.\n\nmay apply to VCAT if they believe that the rental provider has unreasonably refused consent for a modification mentioned in the Act.\n\nat the end of the agreement, must restore the premises to the condition it was in before they moved in (excluding fair wear and tear). This includes removing all modifications, unless the parties agree they do not need to be removed.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c31",
+      "number": "Part D",
+      "text": "The rental provider:\n\nmust not unreasonably refuse consent for certain modifications.\n\nA list of the modifications that the rental provider cannot unreasonably refuse consent for is available on the Consumer Affairs Victoria website at www.consumer.vic.gov.au/renting.\n\nLocks\n\nThe rental provider must ensure the premises:\n\nhas locks to secure all windows capable of having a lock, and\n\nhas deadlocks (a deadlock is a deadlatch with at least one cylinder) for external doors that are able to be secured with a functioning deadlock, and\n\nmeets the rental minimum standards for locks and window locks.\n\nExternal doors which are not able to be secured with a functioning deadlock must at least be fitted with a locking device that:\n\nis operated by a key from the outside; and\n\nmay be unlocked from the inside with or without a key.\n\nThe renter must obtain consent from the rental provider to change a lock in the master key system.\n\nThe rental provider must not unreasonably refuse consent for a renter seeking to change a lock in the master key system.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c32",
+      "number": "Part D",
+      "text": "The rental provider must not give a key to a person excluded from the premises under a:\n\nfamily violence intervention order; or\n\nfamily violence safety notice; or\n\nrecognised non-local DVO; or\n\npersonal safety intervention order.\n\nRepairs\n\nOnly a suitably qualified person must do repairs - both urgent and non-urgent.\n\nUrgent repairs\n\nSection 3(1) of the Act defines urgent repairs. Refer to the Consumer Affairs Victoria website for the full list of urgent repairs and for more information, visit www.consumer.vic.gov.au/urgentrepairs.\n\nUrgent repairs include failure or breakdown of any essential service or appliance provided for hot water, cooking, heating or laundering supplied by the rental provider.\n\nThe rental provider must carry out urgent repairs after being notified.\n\nA renter may arrange for urgent repairs to be done if they have taken reasonable steps to arrange for the rental provider to immediately do the repairs and the rental provider has not carried out the repairs.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c33",
+      "number": "Part D",
+      "text": "If the renter has arranged for urgent repairs, the renter may be reimbursed directly by the rental provider for the reasonable cost of repairs up to $2,500.\n\nThe renter may apply to VCAT for an order requiring the rental provider to carry out urgent repairs if:\n\nthe renter cannot meet the cost of the repairs; or\n\nthe cost of repairs is more than $2,500; or\n\nthe rental provider refuses to pay the cost of repairs if it is carried out by the renter.\n\nNon-urgent repairs\n\nThe renter must notify the rental provider, in writing, as soon as practicable of:\n\ndamage to the premises.\n\nbreakdown of facilities, fixtures, furniture or equipment supplied by the rental provider.\n\nThe rental provider must carry out non-urgent repairs in reasonable time.\n\nThe renter can apply to VCAT for an order requiring the rental provider to do the repairs if the rental provider has not carried out the repairs within 14 days of receiving notice of the need for repair.\n\nAssignment or sub-letting\n\nThe renter:\n\nmust not assign (transfer to another person) or sub-let the whole or any part of the premises without the written consent of the rental provider.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c34",
+      "number": "Part D",
+      "text": "The rental provider may give the renter notice to vacate if the renter assigns or sublets the premises without consent.\n\nThe rental provider:\n\ncannot unreasonably withhold consent to assign or sub-let the premises.\n\nmust not demand or receive a fee or payment for consent, other than reasonable expenses incurred by the assignment.\n\nRent\n\nThe rental provider must give the renter at least 90 days' written notice of a proposed rent increase.\n\nRent cannot be increased more than once every\n12 months.\n\nIf the rental provider or agent does not provide a receipt for rent, the renter may request a receipt.\n\nThe rental provider must not increase the rent under a fixed term agreement unless the agreement provides for an increase.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c35",
+      "number": "Part D",
+      "text": "Access and entry\n\nThe rental provider may enter the premises:\n\nat any time, if the renter has agreed within the last 7 days.\n\nto do an inspection but not more than once every 6 months.\n\nto comply with the rental provider's duties under the Act.\n\nto show the premises or conduct an open inspection to sell, rent or value the premises.\n\nto take images or video for advertising a property that is for sale or rent.\n\nif they believe the renter has failed to follow their duties under the Act.\n\nto do a pre-termination inspection where the renter has applied to have the agreement terminated because of family violence or personal violence.\n\nThe renter must allow entry to the premises where the rental provider has followed proper procedure.\n\nThe renter is entitled to a set amount of compensation for each sales inspection.\n\nPets\n\nThe renter must seek consent from the rental provider before keeping a pet on the premises.\n\nThe rental provider must not unreasonably refuse a request to keep a pet.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c36",
+      "number": "Part D",
+      "text": "Smoke Alarms\n\nThe rental provider must ensure that any smoke alarm installed in the rented premises is:\n\ncorrectly installed and in working condition; and\n\nfitted with batteries or replacement batteries; and\n\ntested at least once every 12 months in accordance with any instructions by the manufacturer of the smoke alarm.\n\nIf a smoke alarm installed in the rented premises does not meet the requirements set out above, the renter may issue a request to the rental provider for urgent repairs to the smoke alarm in accordance with section 72AA of the Act.\n\nOn receiving notice from the renter under the clause above, the rental provider or the provider's agent must immediately arrange for the repairs to be carried out.\n\nAny testing, repair or replacement of a smoke alarm that is powered by a mains electricity supply must be undertaken by a suitably qualified person.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c37",
+      "number": "Part E",
+      "text": "Part E - Additional terms",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c38",
+      "number": "21",
+      "text": "21 Further details (if any)\n\nList any additional terms to this agreement. The terms listed must not exclude, restrict or modify any of the rights and duties included in the Act.\n\nAdditional terms must also comply with the Australian Consumer Law (Victoria). For example, they cannot be unfair terms, which will have no effect. Contact Consumer Affairs Victoria on 1300 55 81 81 for further information or visit unfair contract terms at the Consumer Affairs Victoria website.\n\nNote: If you need extra space, attach a separate sheet. Both the rental provider and renter should sign and date all attachments.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c39",
+      "number": "22",
+      "text": "22 Signatures\n\nThis agreement is made under the Residential Tenancies Act 1997.\n\nBefore signing you must read Part D - Rights and obligations in this form.\n\nRental provider\n\nSignature of rental provider 1\n\nDate\n\nSignature of rental provider 2\n\nDate\n\nRenter(s)\n\nAll renters listed must sign this residential rental agreement.\n\nSignature of renter 1\n\nDate\n\nSignature of renter 2\n\nDate\n\nSignature of renter 3\n\nDate\n\nSignature of renter 4\n\nDate\n\nNote: Each renter who is a party to the agreement must sign and date here. If there are more than four renters, include details on an extra page.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c40",
+      "number": "22",
+      "text": "Help or further information\n\nFor further information, visit the renting section - Consumer Affairs Victoria website at www.consumer.vic.gov.au/renting or call Consumer Affairs Victoria on 1300 55 81 81.\n\nTelephone interpreter service\n\nIf you have difficulty understanding English, contact the Translating and Interpreting Service (TIS) on 131 450 (for the cost of a local call) and ask to be put through to an Information Officer at Consumer Affairs Victoria on 1300 55 81 81\n\nArabic\n\nإذا كان لديك صعوبة في فهم اللغة الإنكليزية، اتصل بخدمة الترجمة التحريرية والشفوية (TIS) على الرقم 450 131 (بكلفة مكالمة محلية) واطلب أن يوصلوك بموظف معلومات في دائرة شؤون المستهلك في فكتوريا على الرقم 81 81 55 1300.\n\nTurkish İngilize anlamakta güçlük çekiyorsanız, 131 450'den (şehir içi konuşma ücretine) Yazılı ve Sözlü Tercümanlık Servisini (TIS) arayarak 1300 55 81 81 numerali telefondan Victoria Tüketici İşleri'ni aramalarını ve size bir Danişma Memuru ile görüştürmelerini isteyiniz.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c41",
+      "number": "22",
+      "text": "Vietnamese Nếu quí vị không hiểu tiếng Anh, xin liên lạc với Dịch Vụ Thông Phiên Dịch (TIS) qua số 131 450 (với giá biểu của cú gọi địa phương) và yêu cầu được nối đường dây tới một Nhân Viên Thông Tin tại Bộ Tiêu Thụ Sự Vụ Victoria (Consumer Affairs Victoria) qua số 1300 55 81 81.\n\nSomali Haddii aad dhibaato ku qabto fahmida Ingiriiska, La xiriir Adeega Tarjumida iyo Afcelinta (TIS) telefoonka 131 450 (qiimaha meesha aad joogto) weydiisuna in lagugu xiro Sarkaalka Macluumaadka ee Arrimaha Macmiilaha\n\nFiktooriya tel: 1300 55 81 81.\n\nChinese 如果您聽不大懂英語，請打電話給口譯和筆譯服務處，電話：131 450（衹花費一個普通電話費），讓他們幫您接通維多利亞消費者事務處（Consumer Affairs Victoria）的信息官員，電話：1300 55 81 81。\n\nSerbian Ако вам је тешко да разумете енглески, назовите Службу преводилаца и тумача (Translating and Interpreting Service - TIS) на 131 450 (по цену локалног позива) и замолите их да вас повежу са Службеником за информације (Information Officer) у Викторијској Служби за потрошачка питања (Consumer Affairs Victoria) на 1300 55 81 81.\n\nAmharic በእንግሊዝኛ ቋንቋ ለመረዳት ችግር ካለብዎ የአስተርጓሚ አገልግሎትን (TIS) በስልክ ቁጥር 131 450 (በአካባቢ ስልክ ጥሪ ሂሳብ) በመደወል ለቪክቶሪያ ደንበኞች ጉዳይ ቢሮ በስልክ ቁጥር 1300 55 81 81 ደውሎ ከመረጃ አቅራቢ ሠራተኛ ጋር እንዲያገናኝዎት መጠየቅ።\n\nDari",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c42",
+      "number": "22",
+      "text": "اگر شما مشکل دانستن زبان انگلیسی دارید، با اداره خدمات ترجمانی تحریری و شفاهی (TIS)به شماره 450 131 به قیمت مخابره محلی تماس بگیرید و بخواهید که شما را به کارمند معلومات دفتر امور مهاجرین ویکتوریا به شماره 1300 55 81 81 ارتباط دهد.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c43",
+      "number": "22",
+      "text": "Croatian Ako nerazumijete dovoljno engleski, nazovite Službu tumača i prevoditelja (TIS) na 131 450 (po cijeni mjesnog poziva) i zamolite da vas spoje s djelatnikom za obavijesti u Consumer Affairs Victoria na 1300 55 81 81.\n\nGreek Αν έχετε δυσκολίες στην κατανόηση της αγγλικής γλώσσας, επικοινωνήστε με την Υπηρεσία Μετάφρασης και Διερμηνείας (ΤΙS) στο 131 450 (με το κόστος μιας τοπικής κλήσης) και ζητήστε να σας συνδέσουν με έναν Υπάλληλο Πληροφοριών στην Υπηρεσία Προστασίας Καταναλωτών Βικτώριας (Consumer Affairs Victoria) στον αριθμό 1300 55 81 81.\n\nItalian Se avete difficoltà a comprendere l'inglese, contattate il servizio interpreti e traduttori, cioè il Translating and Interpreting Service (TIS) al 131 450 (per il costo di una chiamata locale), e chiedete di essee messi in comunicazione con un operatore addetto alle informazioni del dipartimento \"Consumer Affairs Victoria\" al numero 1300 55 81 81.",
+      "tags": [],
+      "annotated": false
+    }
+  ]
+}

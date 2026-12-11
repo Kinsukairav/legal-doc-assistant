@@ -17,8 +17,8 @@ Languages: **English, Hindi, Punjabi**. Every output carries a disclaimer:
 
 | ID | Module | Detail |
 |----|--------|--------|
-| M1 | Extraction + Cleaning | PDF / DOCX / plain-text ingestion; OCR fallback; normalisation |
-| M2 | Clause Segmentation + Doc-Type Detection | Rule + ML hybrid segmenter; doc-type classifier |
+| M1 | Extraction + Cleaning | PDF / DOCX / plain-text ingestion; no OCR (scanned PDFs out of scope); normalisation |
+| M2 | Clause Segmentation + Doc-Type Detection | Regex rule segmenter with LLM fallback (no ML segmenter); doc-type classifier |
 | M3 | Clause Tagging | Fine-tuned XLM-R, multi-label (obligation / right / deadline / penalty); LLM field extraction (party / date / amount) |
 | M4 | Clause-Structured Summary + Highlighting | Abstractive clause-level summaries; colour-coded highlights |
 | M5 | Hybrid RAG Q&A | BM25 + multilingual dense (FAISS), top-k retrieval, clause citations; abstain when unsupported |
@@ -73,22 +73,54 @@ Languages: **English, Hindi, Punjabi**. Every output carries a disclaimer:
 
 | `doc_id` | `doc_type` | Status |
 |----------|------------|--------|
-| `rent_01` | `rental_agreement` | `[ ]` not-yet-collected |
-| `rent_02` | `rental_agreement` | `[ ]` not-yet-collected |
-| `rent_03` | `rental_agreement` | `[ ]` not-yet-collected |
-| `rent_04` | `rental_agreement` | `[ ]` not-yet-collected |
-| `tos_01` | `terms_of_service` | `[ ]` not-yet-collected |
-| `tos_02` | `terms_of_service` | `[ ]` not-yet-collected |
-| `tos_03` | `terms_of_service` | `[ ]` not-yet-collected |
-| `tos_04` | `terms_of_service` | `[ ]` not-yet-collected |
-| `gov_01` | `government_notice` | `[ ]` not-yet-collected |
-| `gov_02` | `government_notice` | `[ ]` not-yet-collected |
-| `gov_03` | `government_notice` | `[ ]` not-yet-collected |
-| `gov_04` | `government_notice` | `[ ]` not-yet-collected |
+| `rent_01` | `rental_agreement` | `[x]` collected (`rent_01.txt`, ~5p eq., `CC0-1.0`, 29 clauses) |
+| `rent_02` | `rental_agreement` | `[x]` collected (`rent_02.docx`, 9p, `CC BY 4.0`, 43 clauses) |
+| `rent_03` | `rental_agreement` | `[x]` collected (`rent_03.pdf`, 12p, `CC BY 3.0 AU`, 290 clauses — flagged `>80`) |
+| `rent_04` | `rental_agreement` | `[x]` collected (`rent_04.pdf`, 14p, Crown Copyright non-commercial, 51 clauses) |
+| `tos_01` | `terms_of_service` | `[x]` collected (`tos_01.txt`, ~7p eq., `CC BY 4.0`, 44 clauses) |
+| `tos_02` | `terms_of_service` | `[x]` collected (`tos_02.txt`, ~5p eq., `CC0-1.0`, 25 clauses) |
+| `tos_03` | `terms_of_service` | `[x]` collected (`tos_03.txt`, ~3p eq., `CC BY-SA 4.0`, 22 clauses) |
+| `tos_04` | `terms_of_service` | `[x]` collected (`tos_04.txt`, ~7p eq., `CC BY-SA 2.0`, 25 clauses) |
+| `gov_01` | `government_notice` | `[x]` collected (`gov_01.pdf`, 5p, `UNCLEAR - verify before publishing`, 32 clauses) |
+| `gov_02` | `government_notice` | `[x]` collected (`gov_02.pdf`, 3p, `UNCLEAR - verify before publishing`, 15 clauses) |
+| `gov_03` | `government_notice` | `[x]` collected (`gov_03.txt`, ~10p eq., `OGL v3.0`, 48 clauses) |
+| `gov_04` | `government_notice` | `[x]` collected (`gov_04.pdf`, 2p, US Public Domain `17 U.S.C. 105`, 10 clauses) |
 
 ---
 
 ## 4 · LOG
+
+### 2026-12-11 — Step 2b: Public corpus collection & M1/M2 fixes
+
+**What was built / updated:**
+- **SPEC alignment (`project.md` Section 1):** Updated M1 to specify `no OCR (scanned PDFs out of scope)` and M2 to specify `Regex rule segmenter with LLM fallback (no ML segmenter)`.
+- **Corpus manifest & raw files (`data/manifest.csv`, `data/raw/*` gitignored):** Collected 12 real public English documents (4 `rental_agreement`, 4 `terms_of_service`, 4 `government_notice`, 2–14 pages / eq., zero private PII), verified source reuse/license notices on every origin page, and converted HTML/Markdown ToS/notice/template sources cleanly to `.txt`.
+- **Gold templates (`data/gold/*.clauses.json`, `*.qa.json`, `*.summary.txt`):** Generated annotation templates for all 12 documents (`634` total clauses; `0` annotated yet).
+- **Ingestion/cleaning/segmentation fixes from real-corpus audit (+4 tests, 39 total passing):**
+  - `src/legalassist/ingestion/extract.py`: added `_extract_pdf_page_text` column-aware PDF extraction (detects clean two-column prose bands outside top banners/footers and bordered grids so `rent_03` and `gov_04` read left column before right column).
+  - `src/legalassist/ingestion/clean.py`: normalized embedded `Page N of M` / `Page N` tokens in `_header_footer_key` when counting `>50%` repeated header/footer lines (`rent_03`, `rent_04`, `gov_02`).
+  - `src/legalassist/segmentation/segment.py`: added substantial-preamble (`>=200` chars) retention, lone top ALL-CAPS title fallback to `_paragraph_fallback` (`tos_03`), capital-letter (`A. ...`), Roman (`I. ...`), and bare-integer (`1 Title`) heading detection with false-positive guards (`F. No.`, lone `AND`), consecutive wrapped ALL-CAPS heading merging (`gov_04`), non-alphabetic orphan stub filtering (`gov_01`), and line/whitespace fallback in `_split_span_sentences` so every clause obeys `<= 1200` chars.
+  - Updated `tests/test_annotation_tooling.py` for the populated 12-row `manifest.csv` and added regression tests in `tests/test_ingestion.py` and `tests/test_segmentation.py`.
+
+**How to run:**
+```powershell
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output pytest "tests" -v
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output python -m scripts.prepare_annotation
+& "C:\ProgramData\miniconda3\condabin\conda.bat" run -n NLP_Project --no-capture-output python -m scripts.corpus_stats
+```
+
+**Corpus statistics (`scripts.corpus_stats` after fixes):**
+- `Documents: 12 | Clauses: 634 | Annotated: 0` (correct `doc_type` detected for all 12).
+- Per-doc clauses: `gov_01=32`, `gov_02=15`, `gov_03=48`, `gov_04=10`, `rent_01=29`, `rent_02=43`, `rent_03=290`, `rent_04=51`, `tos_01=44`, `tos_02=25`, `tos_03=22`, `tos_04=25`.
+- Clause count flags (`< 10` or `> 80`): **`rent_03` (`290` clauses)** exceeds 80 because Form 18a spans 12 two-column pages with 18 Items and 44 statutory clauses broken into fine-grained `(a)–(f)` sub-clauses. All other 11 documents are between `10` and `51` clauses.
+
+**Known limitations:**
+- `gov_01` and `gov_02` (`gstcouncil.gov.in`) carry `UNCLEAR - verify before publishing` due to the site's permission-by-email copyright policy clause.
+- Page 1 of `rent_04` retains its unique Crown copyright/form footer string (`"2229E (2020/12) © Queen's Printer for Ontario, 2020 Disponible en français Page 1 of 14"`) inside `c3` while pages 2–14 footers are stripped cleanly.
+- Gold clause tags, Q&A pairs, and reference summaries are initialized as unannotated templates pending manual annotation.
+
+**Next step:**
+- Manually annotate gold clause tags (via `tools/annotate.html`), QA pairs (`*.qa.json`), and reference summaries (`*.summary.txt`), then re-run Step 3 baselines and proceed to Step 4 (BiLSTM + XLM-R tagging).
 
 ### 2026-12-01 — Step 3: Classical baselines and evaluation utilities
 

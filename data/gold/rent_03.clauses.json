@@ -1,0 +1,2036 @@
+{
+  "doc_id": "rent_03",
+  "doc_type": "rental_agreement",
+  "clauses": [
+    {
+      "id": "c1",
+      "number": "Part 1",
+      "text": "Part 1 Tenancy information\nItem 1.1 Lessor\n1\nName/trading name\nAddress\nPostcode",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c2",
+      "number": "1.2",
+      "text": "1.2 Phone Mobile ABN (optional)\nEmail\nNote - Item 1.2 is optional.\nItem 2.1 Tenant/s\n2",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c3",
+      "number": "1",
+      "text": "1. Full name/s\nPhone Email\nEmergency contact full name/s\nEmergency contact phone\nEmergency contact email",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c4",
+      "number": "2",
+      "text": "2. Full name/s\nPhone Email\nEmergency contact full name/s\nEmergency contact phone\nEmergency contact email",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c5",
+      "number": "3",
+      "text": "3. Full name/s\nPhone Email\nEmergency contact full name/s\nEmergency contact phone\nEmergency contact email",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c6",
+      "number": "2.2",
+      "text": "2.2 Address for service (if different from address of the premises in item 5.1) Attach a separate list\nItem 2.2 is optional. See clause 48(4).\nItem 3.1 Lessor's agent If applicable.\n3\nFull name/trading name\nAddress\nPostcode",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c7",
+      "number": "3.2",
+      "text": "3.2 Phone Mobile ABN (optional)\nEmail\nNote - Item 3.2 is optional.\n\nItem Notices may be given to\n4 (Indicate if the email is different from item 1, 2 or 3 above)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c8",
+      "number": "4.1",
+      "text": "4.1 Lessor\nEmail Yes No\nText message Yes No Facsimile Yes No",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c9",
+      "number": "4.2",
+      "text": "4.2 Tenant/s\nEmail Yes No\nText message Yes No Facsimile Yes No",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c10",
+      "number": "4.3",
+      "text": "4.3 Agent\nEmail Yes No\nText message Yes No Facsimile Yes No\nItem 5.1 Address of the rental premises\n5\nPostcode",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c11",
+      "number": "5.2",
+      "text": "5.2 Inclusions provided. For example, furniture or other household goods let with the premises. Attach list if necessary",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c12",
+      "number": "5.3",
+      "text": "5.3 Details of current repair orders for the rental premises or inclusions\nItem 6.1 The term of the agreement is fixed term agreement periodic agreement\n6",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c13",
+      "number": "6.2",
+      "text": "6.2 Starting on 6.3 Ending on\nSee clause 4(2) Fixed term agreements only. For continuation of tenancy agreement, see clause 6\nItem\nRent $ weekly fortnightly monthly See clause 8(1)\n7\nItem Rent must be paid on the day of each\n8\nInsert day. See clause 8(2) Insert week, fortnight or month\nItem Methods of rent payment Insert the ways the rent must be paid. See clause 8(3)(a)\n9\nMethod 1\nMethod 2\nDetails for direct credit\nBSB no. Bank/building society/credit union\nAccount no. Account name\nPayment reference\n\nItem Place of rent payment Insert where the rent must be paid. Item 10 is optional. See clause 8(6) to (8)\n10\nItem Day of last rent increase Insert the day the rent was last increased for the premises\n11\nN ote: The lessor/lessor's agent must not increase, or propose to increase, the rent payable by a tenant less than 12 months after the last rent\nincrease for the residential premises. Rent increase requirements do not apply to exempt lessors. The Act provides definitions for an exempt lessor.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c14",
+      "number": "6.2",
+      "text": "Item\nRental bond amount $ See clause 13\n12\nItem 13.1 The services supplied to the premises for which the tenant must pay See clause 16\n13\nElectricity Yes No Any other service that a tenant must pay Yes No\nGas Yes No Type See special terms (page 12)\nPhone Yes No",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c15",
+      "number": "13.2",
+      "text": "13.2 Is the tenant to pay for water supplied to the premises See clause 17\nYes No\nItem If the premises is not individually metered for a service under item 13.1, the apportionment of the cost of the service for which\n14 the tenant must pay.\nFor example, insert the percentage of the total charge the tenant must pay. See clause 16(c)\nElectricity Any other service stated in item 13.1\nSee special terms (page 12)\nGas\nPhone\nItem How services must be paid for Insert for each how the tenant must pay. See clause 16(d)\n15\nElectricity\nGas\nPhone\nAny other service stated in item 13.1\nSee special terms (page 12)\nItem\nNumber of persons allowed to reside at the premises See clause 22\n16\nItem 17.1 Are there any body corporate by-laws applicable to the occupation of the premises by a tenant? Yes No\n17",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c16",
+      "number": "17.2",
+      "text": "17.2 Has the tenant been given a copy of the relevant by-laws See clause 23 Yes No\nItem 18.1 Name and telephone number of the lessor's nominated repairer for each of the following repairs\n18\nElectrical repairs Phone\nPlumbing repairs Phone\nOther repairs Phone",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c17",
+      "number": "18.2",
+      "text": "18.2 Are the nominated repairers the tenant's first point of contact for notifying the need for emergency repairs? See clause 31(4)\nYes\nNo - please provide lessor contact details below\nName Phone\nItem The type and number of pets approved by the lessor to be kept at the premises See clauses 34 to 37\n19\nType Number Type Number\nF or more information on what is defined as a pet and working dog visit the RTA's Renting with pets webpage.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c18",
+      "number": "Part 2",
+      "text": "Part 2 Standard Terms\nDivision 1 Preliminary",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c19",
+      "number": "1",
+      "text": "1 Interpretation\nIn this agreement -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c20",
+      "number": "1(a)",
+      "text": "(a) a reference to the premises includes a reference to any\ninclusions for the premises stated in item 5.2; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c21",
+      "number": "1(b)",
+      "text": "(b) a reference to a numbered section is a reference to\nthe section in the Residential Tenancies and Rooming\nAccommodation Act 2008 (the Act) with that number; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c22",
+      "number": "1(c)",
+      "text": "(c) a reference to a numbered item is a reference to the item\nwith that number in part 1 of this agreement; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c23",
+      "number": "1(d)",
+      "text": "(d) a reference to a numbered clause is a reference to the\nclause of this agreement with that number.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c24",
+      "number": "2",
+      "text": "2 Terms of a general tenancy agreement - ss 52\nand 54-56\n(1) This part states, under section 55, the standard terms of a\ngeneral tenancy agreement.\n(2) The Act also imposes duties on, and gives entitlements to,\nthe lessor and tenant that are taken to be included as terms of\nthis agreement.\n(3) The lessor and tenant may agree on other terms of this\nagreement (special terms).\n(4) A duty or entitlement under the Act overrides a standard term or\nspecial term if the term is inconsistent with the duty or entitlement.\n(5) A standard term overrides a special term if they are inconsistent.\n(6) Any body corporate by-laws that apply to the occupation of the\npremises by the tenant, for the time being in force, are taken to\nbe terms of this agreement.\n(7) A breach of this agreement may also be an offence under the Act.\nExamples for subclause (7) -\n1 It is an offence for the lessor or lessor's agent to enter the premises\nin contravention of the rules of entry under sections 192 to 199.\n2 It is an offence if the tenant does not sign and return the condition\nreport to the lessor or lessor's agent under section 65.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c25",
+      "number": "3",
+      "text": "3 More than 1 lessor or tenant\n(1) This clause applies if more than 1 person is named in item 1 or 2.\n(2) Each lessor named in item 1 must perform all of the lessor's\nobligations under this agreement.\n(3) Each tenant named in item 2 -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c26",
+      "number": "3(a)",
+      "text": "(a) holds their interest in the tenancy -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c27",
+      "number": "3(a)(i)",
+      "text": "(i) if a special term states the tenants are joint tenants-as\na joint tenant; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c28",
+      "number": "3(a)(ii)",
+      "text": "(ii) otherwise-as a tenant in common; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c29",
+      "number": "3(b)",
+      "text": "(b) m ust perform all the tenant's obligations under this agreement.\nDivision 2 Entering tenancy",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c30",
+      "number": "4",
+      "text": "4 Start of tenancy\n(1) The tenancy starts on the day stated in item 6.2.\n(2) However, if no day is stated or if the stated day is before the\nsigning of this agreement, the tenancy starts when the tenant\nis or was given a right to occupy the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c31",
+      "number": "5",
+      "text": "5 Entry condition report - s 65\n(1) The lessor or lessor's agent must prepare, in the approved form,\nand sign a condition report for the premises.\n(2) A copy of the condition report must be given to the tenant on\nor before the day the tenant occupies the premises under this\nagreement.\n(3) If the tenant does not agree with the condition report, the\ntenant must mark the copy of the report in an appropriate way\nto show the parts the tenant disagrees with.\n(4) The tenant must sign and return the copy of the condition report\nto the lessor or lessor's agent no later than 7 days after the later\nof the following days -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c32",
+      "number": "5(a)",
+      "text": "(a) the day the tenant occupies the premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c33",
+      "number": "5(b)",
+      "text": "(b) the day the tenant is given the copy of the condition report.\n(5) After the copy of the condition report is returned to the lessor\nor lessor's agent by the tenant, the lessor or lessor's agent must\nmake a copy of the condition report and return it to the tenant\nwithin 14 days.\n(6) However, the lessor or lessor's agent does not have to prepare a\ncondition report for the premises if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c34",
+      "number": "5(a)",
+      "text": "(a) this agreement has the effect of continuing the tenant's right\nto occupy the premises under an earlier residential tenancy\nagreement; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c35",
+      "number": "5(b)",
+      "text": "(b) i n accordance with the Act, a condition report was prepared\nfor the premises for the earlier residential tenancy agreement.\n(7) If a condition report is not prepared for this agreement because\nsubclause (6) applies, the condition report prepared for the\nearlier residential tenancy agreement is taken to be the condition\nreport for this agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c36",
+      "number": "6",
+      "text": "6 Continuation of fixed term agreement - s 70\n(1) This clause applies if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c37",
+      "number": "6(a)",
+      "text": "(a) this agreement is a fixed term agreement; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c38",
+      "number": "6(b)",
+      "text": "(b) none of the following notices are given, or agreements\nor applications made, before the day the term ends (the\nend day) -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c39",
+      "number": "6(b)(i)",
+      "text": "(i) a notice to leave;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c40",
+      "number": "6(b)(ii)",
+      "text": "(ii) a notice of intention to leave;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c41",
+      "number": "6(b)(iii)",
+      "text": "(iii) an abandonment termination notice;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c42",
+      "number": "6(b)(iv)",
+      "text": "(iv) a notice, agreement or application relating to the death\nof a sole tenant under section 324A;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c43",
+      "number": "6(b)(v)",
+      "text": "(v) a separate written agreement between the lessor and\ntenant under section 277(a) to end this agreement.\n(2) This agreement, other than a term about this agreement's term,\ncontinues to apply after the end day on the basis that the tenant\nis holding over under a periodic agreement.\nNote - For more information about certain notices, see the information\nstatement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c44",
+      "number": "7",
+      "text": "7 Costs apply to early ending of fixed term\nagreement - s 357A\n(1) This clause applies if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c45",
+      "number": "7(a)",
+      "text": "(a) this agreement is a fixed term agreement; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c46",
+      "number": "7(b)",
+      "text": "(b) the tenant ends this agreement before the term ends other\nthan in a way permitted under the Act.\n(2) The tenant must pay the reletting costs under section 357A(3).\nNote - For when the tenant may end this agreement early, under the Act,\nsee clause 40 and the information statement.\n(3) This clause does not apply if, after experiencing domestic\nviolence, the tenant ends the tenant's interest in this agreement\nunder chapter 5, part 1, division 3, subdivision 2A of the Act.\nFor more information visit the Domestic violence in a rental\nproperty webpage on the RTA website.\n\nDivision 3 Rent",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c47",
+      "number": "8",
+      "text": "8 When, how and where rent must be paid\n- ss 83 - 85\n(1) The tenant must pay the rent stated in item 7.\n(2) The rent must be paid on the days stated in item 8.\n(3) The rent must be paid -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c48",
+      "number": "8(a)",
+      "text": "(a) in a way stated in item 9; or\nNote - Under section 83, at least 2 ways for the tenant to pay the rent\nmust be stated in this agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c49",
+      "number": "8(b)",
+      "text": "(b) in a way agreed after the signing of this agreement by -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c50",
+      "number": "8(b)(i)",
+      "text": "(i) the lessor or tenant giving the other party a notice\nproposing a way; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c51",
+      "number": "8(b)(ii)",
+      "text": "(ii) the other party agreeing to the proposal in writing; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c52",
+      "number": "8(c)",
+      "text": "(c) if the lessor or lessor's agent intends to change the way\nrent is paid to a way that is not stated in item 9 and no way\nis agreed to after the signing of this agreement - in a way\nthe lessor or lessor's agent proposes by notice to the tenant\nunder section 84A.\n(4) The lessor or lessor's agent must give the tenant a notice\nadvising of the costs associated with the ways to pay rent\noffered to the tenant that the tenant would not reasonably\nbe aware of if the lessor or lessor's agent knows or could\nreasonably be expected to find out about the costs.\n(5) Also, the lessor or lessor's agent must declare any financial\nbenefit the lessor or lessor's agent may receive if the tenant uses\na particular way to pay rent.\n(6) If a place is stated in item 10, the rent must be paid at the place.\n(7) If, after the signing of this agreement, the lessor gives a notice\nto the tenant stating a place, or a different place, for payment\nof rent and the place is reasonable, the rent must be paid at the\nplace while the notice is in force.\n(8) If no place is stated in item 10 and there is no notice stating a\nplace, the rent must be paid at an appropriate place.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c53",
+      "number": "8(c)",
+      "text": "Examples of an appropriate place -\n• the lessor's address for service\n• the office of the lessor's agent",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c54",
+      "number": "9",
+      "text": "9 Rent in advance - s 87\nThe lessor or lessor's agent may require the tenant to pay rent in\nadvance only if the payment is not more than -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c55",
+      "number": "9(a)",
+      "text": "(a) for a periodic agreement - 2 weeks rent; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c56",
+      "number": "9(b)",
+      "text": "(b) for a fixed term agreement - 1 month rent.\nNote - Under section 87(2), the lessor or the lessor's agent must not\nrequire payment of rent under this agreement in a period for which rent\nhas already been paid.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c57",
+      "number": "10",
+      "text": "10 Rent increases - ss 91 and 93\n(1) If the lessor proposes to increase the rent, the lessor must give\nnotice of the proposal to the tenant.\n(2) The notice must state -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c58",
+      "number": "10(a)",
+      "text": "(a) the amount of the increased rent; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c59",
+      "number": "10(b)",
+      "text": "(b) the day from when the rent is payable; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c60",
+      "number": "10(c)",
+      "text": "(c) the day the rent was last increased for the premises.\n(3) The day from when the increased rent is payable must not be\nearlier than the later of the following -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c61",
+      "number": "10(a)",
+      "text": "(a) 2 months after the day the notice is given;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c62",
+      "number": "10(b)",
+      "text": "(b) 12 months after the last rent increase for the premises in\naccordance with section 93.\n(4) Subject to an order of a tribunal, the increased rent is payable\nfrom the day stated in the notice, and this agreement is taken\nto be amended accordingly.\n(5) However, the increased rent is payable by the tenant only if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c63",
+      "number": "10(a)",
+      "text": "(a) the rent is increased in compliance with this clause and\nthe Act; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c64",
+      "number": "10(b)",
+      "text": "(b) the increased rent is not payable earlier than 12 months after\nthe last rent increase for the premises in accordance with\nsection 93; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c65",
+      "number": "10(c)",
+      "text": "(c) the increase in rent does not relate to -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c66",
+      "number": "10(c)(i)",
+      "text": "(i) compliance of the premises with the prescribed\nminimum housing standards; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c67",
+      "number": "10(c)(ii)",
+      "text": "(ii) keeping a pet or working dog at the premises.\n(6) Also, if this agreement is a fixed term agreement, the rent may\nnot be increased before the term ends unless -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c68",
+      "number": "10(a)",
+      "text": "(a) this agreement provides for the rent increase; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c69",
+      "number": "10(b)",
+      "text": "(b) this agreement states the amount of the increase or how the\namount of the increase is to be worked out; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c70",
+      "number": "10(c)",
+      "text": "(c) the increase is made in compliance with the matters\nmentioned in paragraph (b).",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c71",
+      "number": "11",
+      "text": "11 Application to tribunal about rent increase - s 92\n(1) After the lessor gives the tenant notice of a proposed rent\nincrease, the tenant may apply to the tribunal for an order\nreducing or setting aside the amount of the proposed increase if\nthe tenant believes the increase -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c72",
+      "number": "11(a)",
+      "text": "(a) is excessive; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c73",
+      "number": "11(b)",
+      "text": "(b) is not payable under clause 10.\n(2) However, the application must be made -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c74",
+      "number": "11(a)",
+      "text": "(a) within 30 days after the tenant receives the notice; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c75",
+      "number": "11(b)",
+      "text": "(b) if this agreement is a fixed term agreement - before the term\nof this agreement ends.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c76",
+      "number": "12",
+      "text": "12 Rent decreases - s 94\nUnder section 94, the rent may decrease in certain situations.\nNote - For information about the situations, see the information\nstatement.\nDivision 4 Rental bond",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c77",
+      "number": "13",
+      "text": "13 Rental bond required - ss 111 and 116\n(1) If a rental bond is stated in item 12, the tenant must pay to the\nlessor or the lessor's agent the bond -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c78",
+      "number": "13(a)",
+      "text": "(a) if a special term requires the bond to be paid at a stated\ntime - at the stated time; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c79",
+      "number": "13(b)",
+      "text": "(b) if a special term requires the bond to be paid by instalments\n- by instalments; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c80",
+      "number": "13(c)",
+      "text": "(c) otherwise - when the tenant signs this agreement.\nNote - There is a maximum rental bond that may be required. See\nsections 112(1) and 146 and the information statement.\n(2) The lessor or the lessor's agent must, within 10 days of receiving\nthe rental bond or a part of the bond, pay it to the authority and\ngive the authority a notice, in the approved form, about the bond.\n(3) The rental bond is intended to be available to financially protect\nthe lessor if the tenant breaches this agreement.\nExample - The lessor may claim against the rental bond if the tenant\ndoes not leave the premises in the required condition at the end of the\ntenancy.\nNote - For how to apply to the authority or a tribunal for the rental bond\nat the end of the tenancy, see sections 125 to 141 and the information\nstatement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c81",
+      "number": "14",
+      "text": "14 Increase in rental bond - s 154\n(1) The tenant must increase the rental bond if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c82",
+      "number": "14(a)",
+      "text": "(a) the rent increases and the lessor gives notice to the tenant\nto increase the bond; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c83",
+      "number": "14(b)",
+      "text": "(b) the notice is given at least 11 months after -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c84",
+      "number": "14(b)(i)",
+      "text": "(i) this agreement started; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c85",
+      "number": "14(b)(ii)",
+      "text": "(ii) if the bond has been increased previously, following a\nnotice given under this clause - the day stated in the\nnotice, or the last notice, for making the increase.\n(2) The notice must state the increased amount and the day by\nwhich the increase must be made.\n(3) For subclause (2), the day must be at least 1 month after the\nnotice is given to the tenant.\n\nDivision 5 Outgoings",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c86",
+      "number": "15",
+      "text": "15 Outgoings - s 163\n(1) The lessor must pay all charges, levies, premiums, rates or taxes\nfor the premises, other than a service charge for the premises.\nExamples -\nbody corporate levies, council general rates, sewerage charges,\nenvironment levies, land tax\n(2) This clause does not apply if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c87",
+      "number": "15(a)",
+      "text": "(a) the lessor is the State; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c88",
+      "number": "15(b)",
+      "text": "(b) rent is not payable under the agreement; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c89",
+      "number": "15(c)",
+      "text": "(c) t he tenant is an entity receiving financial or other assistance\nfrom the State to supply rented accommodation to persons.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c90",
+      "number": "16",
+      "text": "16 General service charges - ss 164 and 165\nThe tenant must pay a service charge, other than a water\nservice charge, for a service supplied to the premises during the\ntenancy if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c91",
+      "number": "16(a)",
+      "text": "(a) the tenant enjoys or shares the benefit of the service; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c92",
+      "number": "16(b)",
+      "text": "(b) the service is stated in item 13.1; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c93",
+      "number": "16(c)",
+      "text": "(c) e ither -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c94",
+      "number": "16(c)(i)",
+      "text": "(i) the premises are individually metered for the service; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c95",
+      "number": "16(c)(ii)",
+      "text": "(ii) Item 14 states how the tenant's apportionment of the cost\nof the service is to be worked out; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c96",
+      "number": "16(d)",
+      "text": "(d) item 15 states how the charge may be recovered by the\nlessor from the tenant.\nNote - Section 165(3) limits the amount the tenant must pay.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c97",
+      "number": "17",
+      "text": "17 Water service charges - ss 164, 166 and 166A\n(1) The tenant must pay an amount for the water consumption\ncharges for the premises if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c98",
+      "number": "17(a)",
+      "text": "(a) the tenant is enjoying or sharing the benefit of a water\nservice to the premises; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c99",
+      "number": "17(b)",
+      "text": "(b) the premises are individually metered for the supply of water\nor water is supplied to the premises by delivery by means of\na vehicle; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c100",
+      "number": "17(c)",
+      "text": "(c) Item 13.2 states that the tenant must pay for water supplied\nto the premises.\n(2) However, the tenant does not have to pay an amount -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c101",
+      "number": "17(a)",
+      "text": "(a) that is more than the amount of the water consumption\ncharges payable to the relevant water supplier; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c102",
+      "number": "17(b)",
+      "text": "(b) that is a fixed charge for the water service to the premises.\n(3) Also, the tenant does not have to pay an amount for a\nreasonable quantity of water supplied to the premises for a\nperiod if, during the period, the premises are not water efficient\nfor section 166.\n(4) In deciding what is a reasonable quantity of water for subclause\n(3), regard must be had to the matters mentioned in section\n169(4)(a) to (e).\n(5) The lessor must give the tenant copies of water consumption\ncharges documents within 4 weeks after the lessor receives the\ndocuments.\n(6) The tenant must pay the amount of the water consumption\ncharge to the lessor within 4 weeks after the lessor gives the\ntenant copies of the water consumption charges documents\nabout the incurring of the amount.\n(7) The tenant is not required to pay an amount for the water\nconsumption charges if the tenant has not received a copy of\nthe water consumption charges document about the amount\npayable to the relevant water supplier.\n(8) Subclause (9) applies if water consumption charges are payable\nfor a period that includes part but not all of a period specified, or\nto be specified, in a water consumption charges document.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c103",
+      "number": "17(b)",
+      "text": "(9) The tenant may be required to pay an amount calculated for a\npartial billing under section 166A using -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c104",
+      "number": "17(a)",
+      "text": "(a) a meter reading for the premises recorded in a condition\nreport; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c105",
+      "number": "17(b)",
+      "text": "(b) a reasonable estimate of the volume of water supplied to the\npremises during the period for which water consumption\ncharges are payable by the tenant; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c106",
+      "number": "17(c)",
+      "text": "(c) the rate used to calculate the water consumption charge\nstated in the most recent water consumption charges\ndocument.\n(10) In this clause -\nwater consumption charge, for premises, means the variable\npart of a water service charge assessed on the volume of water\nsupplied to the premises.\nN ote - If there is a dispute about how much water (or any other service\ncharge) the tenant should pay, the lessor or the tenant may attempt\nto resolve the dispute by conciliation.\nwater consumption charges document means a document,\nissued to the lessor by the relevant water supplier, stating the\namount of water consumption charges for the premises that are\npayable to the supplier.\nDivision 6 Rights and obligations\nduring tenancy\nSubdivision 1 Occupation and use of premises",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c107",
+      "number": "18",
+      "text": "18 No legal impediments to occupation - s 181\nThe lessor must ensure there is no legal impediment to\noccupation of the premises by the tenant as a residence for the\nterm of the tenancy if, when entering into this agreement, the\nlessor knew about the impediment or ought reasonably to have\nknown about it.\nExamples of possible legal impediments -\n• if there is a mortgage over the premises, the lessor might need to\nobtain approval from the mortgagee before the tenancy can start\n• a certificate might be required under the Building Act 1975 before\nthe premises can lawfully be occupied\n• the zoning of the land might prevent use of a building on the land\nas a residence.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c108",
+      "number": "19",
+      "text": "19 Vacant possession and quiet enjoyment\n- ss 182 and 183\n(1) The lessor must ensure the tenant has vacant possession of the\npremises (other than a part of the premises that the tenant does\nnot have a right to occupy exclusively) on the day the tenant is\nentitled to occupy the premises under this agreement.\nNote - Parts of the premises where the tenant does not have a right to\noccupy exclusively may be identified in a special term.\n(2) The lessor must take reasonable steps to ensure the tenant has\nquiet enjoyment of the premises.\n(3) T he lessor or the lessor's agent must not interfere with the\nreasonable peace, comfort or privacy of the tenant in using\nthe premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c109",
+      "number": "20",
+      "text": "20 Lessor's right to enter the premises - ss 192-199\nThe lessor or the lessor's agent may enter the premises during\nthe tenancy only if the obligations under sections 192 to 199\nhave been complied with.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c110",
+      "number": "21",
+      "text": "21 Tenant's use of premises - ss 10 and 184\n(1) The tenant may use the premises -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c111",
+      "number": "21(a)",
+      "text": "(a) only as a place of residence; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c112",
+      "number": "21(b)",
+      "text": "(b) mainly as a place of residence and for another use allowed\nunder a special term.\n(2) The tenant must not -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c113",
+      "number": "21(a)",
+      "text": "(a) use the premises for an illegal purpose; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c114",
+      "number": "21(b)",
+      "text": "(b) cause a nuisance by the use of the premises; or\nExamples of things that may constitute a nuisance -\n• using paints or chemicals on the premises that go onto or\ncause odours on adjoining land\n• making loud noises\n• allowing large amounts of water to escape onto adjoining land",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c115",
+      "number": "21(c)",
+      "text": "(c) interfere with the reasonable peace, comfort or privacy of\na neighbour of the tenant; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c116",
+      "number": "21(d)",
+      "text": "(d) allow another person on the premises to interfere with the\nreasonable peace, comfort or privacy of a neighbour of\nthe tenant.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c117",
+      "number": "22",
+      "text": "22 Number of occupants allowed\nNo more than the number of persons stated in item 16 may\nreside at the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c118",
+      "number": "23",
+      "text": "23 Body corporate by-laws- s 69\n(1) The lessor must give the tenant a copy of any body corporate\nby-laws applicable to -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c119",
+      "number": "23(a)",
+      "text": "(a) the occupation of the premises; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c120",
+      "number": "23(b)",
+      "text": "(b) any common area available for use by the tenant with\nthe premises.\n(2) The tenant must comply with the body corporate by-laws.\n(3) Subclause (1) does not apply if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c121",
+      "number": "23(a)",
+      "text": "(a) this agreement has the effect of continuing the tenant's right\nto occupy the premises under an earlier residential tenancy\nagreement; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c122",
+      "number": "23(b)",
+      "text": "(b) the lessor gave the tenant a copy of the body corporate\nby-laws in relation to the earlier agreement.\nSubdivision 2 Standard of premises",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c123",
+      "number": "24",
+      "text": "24 Lessor's obligations - s 185\n(1) At the start of the tenancy, the lessor must ensure -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c124",
+      "number": "24(a)",
+      "text": "(a) the premises are clean; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c125",
+      "number": "24(b)",
+      "text": "(b) the premises are fit for the tenant to live in; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c126",
+      "number": "24(c)",
+      "text": "(c) the premises are in good repair; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c127",
+      "number": "24(d)",
+      "text": "(d) the lessor is not in breach of a law dealing with issues about\nthe health or safety of persons using or entering the premises;\nand",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c128",
+      "number": "24(e)",
+      "text": "(e) the premises otherwise comply with any prescribed\nminimum housing standards applying to the premises.\n(2) While the tenancy continues, the lessor must -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c129",
+      "number": "24(a)",
+      "text": "(a) maintain the premises in a way that the premises remain fit\nfor the tenant to live in; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c130",
+      "number": "24(b)",
+      "text": "(b) maintain the premises in good repair; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c131",
+      "number": "24(c)",
+      "text": "(c) ensure any law dealing with issues about the health or safety\nof persons using or entering the premises is complied with;\nand",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c132",
+      "number": "24(d)",
+      "text": "(d) keep any common area included in the premises clean; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c133",
+      "number": "24(e)",
+      "text": "(e) ensure the premises otherwise comply with any prescribed\nminimum housing standards applying to the premises.\n(3) However, the lessor is not required to comply with subclause\n(1)(c) or (2)(a) for any non-standard items and the lessor is not\nresponsible for their maintenance if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c134",
+      "number": "24(a)",
+      "text": "(a) the lessor is the State; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c135",
+      "number": "24(b)",
+      "text": "(b) the non-standard items are stated in this agreement and\nthis agreement states the lessor is not responsible for their\nmaintenance; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c136",
+      "number": "24(c)",
+      "text": "(c) the non-standard items are not necessary and reasonable\nto make the premises a fit place in which to live; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c137",
+      "number": "24(d)",
+      "text": "(d) the non-standard items are not a risk to health or safety; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c138",
+      "number": "24(e)",
+      "text": "(e) for fixtures - the fixtures were not attached to the premises\nby the lessor.\n(4) In this clause -\nnon-standard items means the fixtures attached to the\npremises and inclusions supplied with the premises stated in\nthis agreement for item 5.2.\npremises include any common area available for use by the\ntenant with the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c139",
+      "number": "25",
+      "text": "25 Tenant's obligations generally - s188\n(1) The tenant must keep the premises clean, having regard to their\ncondition at the start of the tenancy.\n(2) The tenant must not maliciously damage, or allow someone else\nto maliciously damage, the premises.\n(3) The tenant's obligations under this clause do not apply to the\nextent the obligations would have the effect of requiring the\ntenant to repair, or compensate the lessor for, damage to the\npremises caused by an act of domestic violence experienced by\nthe tenant.\nFor more information visit the Domestic violence in a rental\nproperty webpage on the RTA website.\nSubdivision 3 The dwelling",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c140",
+      "number": "26",
+      "text": "26 Fixtures or structural changes - ss 207-209\n(1) The tenant may attach a fixture, or make a structural change, to\nthe premises only if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c141",
+      "number": "26(a)",
+      "text": "(a) the tenant gives the lessor a request, in the approved form,\nfor approval to attach the fixture or make the structural\nchange; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c142",
+      "number": "26(b)",
+      "text": "(b) the lessor agrees to the request; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c143",
+      "number": "26(c)",
+      "text": "(c) for body corporate premises-the body corporate agrees to\nthe request; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c144",
+      "number": "26(d)",
+      "text": "(d) the fixture is attached, or structural change is made, in\naccordance with the lessor's agreement.\nNote - Fixtures are generally items permanently attached to land or\nto a building that are intended to become part of the land or building.\nAttaching a fixture may include, for example, gluing, nailing or screwing\nthe fixture to a wall.\n(2) The lessor must -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c145",
+      "number": "26(a)",
+      "text": "(a) decide the request -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c146",
+      "number": "26(a)(i)",
+      "text": "(i) within 28 days after receiving the request; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c147",
+      "number": "26(a)(ii)",
+      "text": "(ii) if the premises are not body corporate premises-within\na longer period, if agreed to by the tenant and lessor; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c148",
+      "number": "26(b)",
+      "text": "(b) advise the tenant of the lessor's decision; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c149",
+      "number": "26(c)",
+      "text": "(c) if the lessor agrees to the request and the premises are body\ncorporate premises -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c150",
+      "number": "26(c)(i)",
+      "text": "(i) state that the lessor's agreement is subject to the\nagreement by the body corporate; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c151",
+      "number": "26(c)(ii)",
+      "text": "(ii) give the request to the body corporate within 28 days\nafter receiving the request; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c152",
+      "number": "26(c)(iii)",
+      "text": "(iii) advise the tenant as soon as reasonably practicable of\nthe body corporate's decision about the request.\n(3) If the lessor agrees to the request, the lessor must give the\ntenant an agreement that -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c153",
+      "number": "26(a)",
+      "text": "(a) is in writing; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c154",
+      "number": "26(b)",
+      "text": "(b) describes the nature of the fixture or structural change; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c155",
+      "number": "26(c)",
+      "text": "(c) states any conditions of the agreement, including any\nconditions given by the body corporate.\nExamples of conditions -\n• that the tenant must maintain the fixture in a particular way\n• that the tenant must remove the fixture and must repair damage\ncaused by removing the fixture\n• that the lessor must compensate the tenant for the fixture if the\ntenant can not remove it\n(4) The tenant must comply with any conditions of the agreement\ngiven by the lessor or body corporate.\n\n(5) In this clause -\nbody corporate premises means premises -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c156",
+      "number": "26(a)",
+      "text": "(a) that are part of a body corporate scheme; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c157",
+      "number": "26(b)",
+      "text": "(b) for which, under a body corporate law or body corporate\nby-law, the approval of the body corporate is required for the\nattachment of a fixture, or the making of a structural change,\nto the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c158",
+      "number": "27",
+      "text": "27 Action by lessor for breach of lessor's\nagreement about fixture or structural change -\ns 209A\n(1) This clause applies if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c159",
+      "number": "27(a)",
+      "text": "(a) the tenant attaches a fixture, or makes a structural change, to\nthe premises; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c160",
+      "number": "27(b)",
+      "text": "(b) the lessor's agreement is given under section 208 to attach\nthe fixture or make the structural change; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c161",
+      "number": "27(c)",
+      "text": "(c) the tenant does not attach the fixture, or make the structural\nchange, in accordance with the lessor's agreement.\n(2) The lessor may -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c162",
+      "number": "27(a)",
+      "text": "(a) take action for a breach of a term of this agreement; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c163",
+      "number": "27(b)",
+      "text": "(b) waive the breach and treat the fixture or structural change as\nan improvement to the premises for the lessor's benefit.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c164",
+      "number": "28",
+      "text": "28 Supply of locks and keys - s 210\n(1) The lessor must supply and maintain all locks necessary to\nensure the premises are reasonably secure.\n(2) The lessor must give the tenant, or if there is more than 1 tenant,\ngive 1 of the tenants, a key for each lock that -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c165",
+      "number": "28(a)",
+      "text": "(a) secures an entry to the premises; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c166",
+      "number": "28(b)",
+      "text": "(b) secures a road or other place normally used to gain access\nto, or leave, the area or building in which the premises are\nsituated; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c167",
+      "number": "28(c)",
+      "text": "(c) is part of the premises.\n(3) If there is more than 1 tenant, the lessor must give the other\ntenants a key for the locks mentioned in subclause (2)(a) and (b).",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c168",
+      "number": "29",
+      "text": "29 Changing locks - ss 211 and 212\n(1) The lessor or tenant may change a lock at the premises only if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c169",
+      "number": "29(a)",
+      "text": "(a) the other party to this agreement agrees to the change; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c170",
+      "number": "29(b)",
+      "text": "(b) the lessor or tenant has a reasonable excuse for making the\nchange; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c171",
+      "number": "29(c)",
+      "text": "(c) the lessor or tenant believes the change is necessary\nbecause of an emergency; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c172",
+      "number": "29(d)",
+      "text": "(d) the lock is changed to comply with an order of the tribunal.\n(2) However, the tenant may also change a lock at the premises if\nthe tenant -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c173",
+      "number": "29(a)",
+      "text": "(a) believes the change is necessary to protect the tenant\nor another occupant of the premises from domestic\nviolence; and\nFor more information visit the Domestic violence in a rental\nproperty webpage on the RTA website.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c174",
+      "number": "29(b)",
+      "text": "(b) engages a locksmith or other qualified tradesperson to\nchange the lock.\n(3) The lessor or tenant must not act unreasonably in failing to\nagree to the change of a lock.\n(4) If the lessor or tenant changes a lock, the lessor or tenant must\ngive the other party to this agreement a key for the changed\nlock, unless -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c175",
+      "number": "29(a)",
+      "text": "(a) the other party agrees to not being given the key; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c176",
+      "number": "29(b)",
+      "text": "(b) the tribunal orders that the key not be given to the other\nparty.\n(5) If the tenant changes a lock under subclause (2) and gives the\nlessor a key for the changed lock, the lessor must not give the\nkey to any other person without the tenant's agreement or a\nreasonable excuse.\n(6) The right of the lessor or tenant to change a lock under this\nclause is subject to a body corporate law or a body corporate\nby-law that applies to the premises.\nSubdivision 4 Damage and repairs",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c177",
+      "number": "30",
+      "text": "30 Meaning of emergency and routine repairs\n- ss 214 and 215\n(1) Emergency repairs are works needed to repair any of the\nfollowing -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c178",
+      "number": "30(a)",
+      "text": "(a) a burst water service or serious water service leak;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c179",
+      "number": "30(b)",
+      "text": "(b) a blocked or broken lavatory system;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c180",
+      "number": "30(c)",
+      "text": "(c) a serious roof leak;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c181",
+      "number": "30(d)",
+      "text": "(d) a gas leak;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c182",
+      "number": "30(e)",
+      "text": "(e) a dangerous electrical fault;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c183",
+      "number": "30(f)",
+      "text": "(f) flooding or serious flood damage;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c184",
+      "number": "30(g)",
+      "text": "(g) serious storm, fire or impact damage;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c185",
+      "number": "30(h)",
+      "text": "(h) a failure or breakdown of the gas, electricity or water supply\nto the premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c186",
+      "number": "30(i)",
+      "text": "(i) a failure or breakdown of an essential service or appliance\non the premises for hot water, cooking or heating;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c187",
+      "number": "30(j)",
+      "text": "(j) a fault or damage that makes the premises unsafe or insecure;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c188",
+      "number": "30(k)",
+      "text": "(k) a fault or damage likely to injure a person, damage property\nor unduly inconvenience a tenant of the premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c189",
+      "number": "30(l)",
+      "text": "(l) a serious fault in a staircase, lift or other common area of\nthe premises that unduly inconveniences a tenant in gaining\naccess to, or using, the premises.\n(2) Also, emergency repairs are works needed for the premises\nto comply with the prescribed minimum housing standards.\n(3) Routine repairs are repairs other than emergency repairs.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c190",
+      "number": "31",
+      "text": "31 Nominated repairer for emergency repairs - s 216\n(1) The lessor's nominated repairer for emergency repairs of a\nparticular type must be stated either -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c191",
+      "number": "31(a)",
+      "text": "(a) in item 18; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c192",
+      "number": "31(b)",
+      "text": "(b) in a notice given by the lessor to the tenant.\n(2) The notice must state -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c193",
+      "number": "31(a)",
+      "text": "(a) the name and telephone number of the nominated\nrepairer; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c194",
+      "number": "31(b)",
+      "text": "(b) w hether or not the nominated repairer is the tenant's first point\nof contact for notifying of the need for emergency repairs.\n(3) The lessor must give notice to the tenant of any change of the\nlessor's nominated repairer or the telephone number of the\nnominated repairer.\n(4) This clause does not apply if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c195",
+      "number": "31(a)",
+      "text": "(a) the lessor has given the tenant a telephone number of the\nlessor; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c196",
+      "number": "31(b)",
+      "text": "(b) the lessor gives notice to the tenant that the lessor is to\narrange for emergency repairs to be made to the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c197",
+      "number": "32",
+      "text": "32 Notice of damage - s 217\n(1) If the tenant knows the premises have been damaged, the\ntenant must give notice as soon as practicable of the damage.\n(2) If the premises need routine repairs, the notice must be given\nto the lessor.\n(3) If the premises need emergency repairs, the notice must be\ngiven to the lessor if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c198",
+      "number": "32(a)",
+      "text": "(a) there is no nominated repairer for the repairs; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c199",
+      "number": "32(b)",
+      "text": "(b) a nominated repairer for the repairs is not the tenant's\nfirst point of contact; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c200",
+      "number": "32(c)",
+      "text": "(c) a nominated repairer for the repairs is the tenant's first\npoint of contact but the tenant has been unable to contact\nthe repairer after making reasonable efforts.\n(4) If the premises need emergency repairs and there is a\nnominated repairer of the lessor for the repairs, the notice\nmust be given to the repairer if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c201",
+      "number": "32(a)",
+      "text": "(a) the repairer is the tenant's first point of contact; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c202",
+      "number": "32(b)",
+      "text": "(b) the repairer is not the tenant's first point of contact but\nthe tenant has been unable to contact the lessor after\nmaking reasonable efforts.\n(5) Despite clause 48, a notice under this clause does not need to\nbe written.\n\n(6) This clause does not apply to the tenant for damage caused by\nan act of domestic violence experienced by the tenant.\nFor more information visit the Domestic violence in a rental\nproperty webpage on the RTA website.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c203",
+      "number": "33",
+      "text": "33 Emergency repairs arranged by tenant - ss 218\nand 219\n(1) The tenant may arrange for a suitably qualified person to make\nemergency repairs of the premises or apply to the tribunal under",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c204",
+      "number": "section 221",
+      "text": "section 221 for orders about the repairs if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c205",
+      "number": "section 221(a)",
+      "text": "(a) the tenant has been unable to notify the lessor or nominated\nrepairer of the need for the repairs; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c206",
+      "number": "section 221(b)",
+      "text": "(b) the repairs are not made within a reasonable time after\nnotice is given.\nNote - Section 219A also provides that the lessor's agent may arrange\nfor emergency repairs.\n(2) The maximum amount that may be incurred for emergency\nrepairs arranged to be made by the tenant is an amount equal\nto the amount payable under this agreement for 4 weeks rent.\nNote - For how the tenant may require reimbursement for the repairs,\nsee sections 219(2) and (3) and 220 and the information statement.\nSubdivision 5 Pets",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c207",
+      "number": "34",
+      "text": "34 Keeping pets and other animals at premises -\nss 184B and 184G\n(1) The tenant may keep a pet or other animal at the premises only\nwith the approval of the lessor.\n(2) However, the tenant may keep a working dog at the premises\nwithout the lessor's approval.\n(3) The tenant has the approval of the lessor to keep a pet at the\npremises if keeping the pet at the premises is consistent with\nitem 19.\nNotes -\n1 If item 19 states 2 cats, the tenant is approved by the lessor to keep\nup to 2 cats at the premises.\n2 For additional approvals to keep a pet at the premises see clause 36.\n(4) An authorisation to keep the pet or working dog at the premises\ncontinues for the life of the pet or working dog and is not\naffected by any of the following matters -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c208",
+      "number": "34(a)",
+      "text": "(a) the ending of this agreement, if the tenant continues\noccupying the premises under a new agreement;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c209",
+      "number": "34(b)",
+      "text": "(b) a change in the lessor or lessor's agent;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c210",
+      "number": "34(c)",
+      "text": "(c) for a working dog - the retirement of the dog from the\nservice the dog provided as a working dog.\n(5) An authorisation to keep a pet, working dog or other animal at\nthe premises may be restricted by a body corporate by-law or\nother law about keeping animals at the premises.\nExamples -\n1 The premises may be subject to a local law that limits the number\nor types of animals that may be kept at the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c211",
+      "number": "2",
+      "text": "2 The premises may be subject to a body corporate by-law that\nrequires the tenant to obtain approval from the body corporate\nbefore keeping a pet at the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c212",
+      "number": "35",
+      "text": "35 Tenant responsible for pets and other animals\n- s 184C\n(1) The tenant is responsible for all nuisance caused by a pet or\nother animal kept at the premises, including, for example, noise\ncaused by the pet or other animal.\n(2) The tenant is responsible for repairing any damage to the\npremises caused by the pet or other animal.\n(3) Damage to the premises caused by the pet or\nother animal is not fair wear and tear.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c213",
+      "number": "36",
+      "text": "36 Request for approval to keep pet - ss 184D\nand 184E\n(1) The tenant may, using the approved form, request the lessor's\napproval to keep a stated pet at the premises.\n(2) The lessor must respond to the tenant's request within 14 days\nafter receiving the request.\n(3) The lessor's response to the request must be in writing\nand state -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c214",
+      "number": "36(a)",
+      "text": "(a) whether the lessor approves or refuses the tenant's\nrequest; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c215",
+      "number": "36(b)",
+      "text": "(b) i f the lessor approves the tenant's request subject to\nconditions - the conditions of the approval; and\nNote - See clause 37 for limitations on conditions of approval\nto keep a pet at the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c216",
+      "number": "36(c)",
+      "text": "(c) i f the lessor refuses the tenant's request -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c217",
+      "number": "36(c)(i)",
+      "text": "(i) the grounds for the refusal; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c218",
+      "number": "36(c)(ii)",
+      "text": "(ii) t he reasons the lessor believes the grounds for the\nrefusal apply to the request.\n(4) T he lessor may refuse the request for approval to keep a pet at\nthe premises only on 1 or more of the following grounds -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c219",
+      "number": "36(a)",
+      "text": "(a) keeping the pet would exceed a reasonable number of\nanimals being kept at the premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c220",
+      "number": "36(b)",
+      "text": "(b) t he premises are unsuitable for keeping the pet because of\na lack of appropriate fencing, open space or another thing\nnecessary to humanely accommodate the pet;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c221",
+      "number": "36(c)",
+      "text": "(c) k eeping the pet is likely to cause damage to the premises\nthat could not practicably be repaired for a cost that is less\nthan the amount of the rental bond for the premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c222",
+      "number": "36(d)",
+      "text": "(d) k eeping the pet would pose an unacceptable risk to the\nhealth and safety of a person, including, for example,\nbecause the pet is venomous;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c223",
+      "number": "36(e)",
+      "text": "(e) keeping the pet would contravene a law;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c224",
+      "number": "36(f)",
+      "text": "(f) keeping the pet would contravene a body corporate by-law\napplying to the premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c225",
+      "number": "36(g)",
+      "text": "(g) i f the lessor proposed reasonable conditions for approval\nand the conditions comply with clause 37 - the tenant has\nnot agreed to the conditions;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c226",
+      "number": "36(h)",
+      "text": "(h) t he animal stated in the request is not a pet as defined in\nsection 184A;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c227",
+      "number": "36(i)",
+      "text": "(i) another ground prescribed by a regulation under section\n184E(1)(j).\n(5) T he lessor is taken to approve the keeping of the pet at the\npremises if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c228",
+      "number": "36(a)",
+      "text": "(a) the lessor does not comply with subclause (2); or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c229",
+      "number": "36(b)",
+      "text": "(b) t he lessor's response does not comply with subclause (3).",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c230",
+      "number": "37",
+      "text": "37 Conditions for approval to keep pet at\npremises - s 184F\n(1) The lessor's approval to keep a pet at the premises may be\nsubject to conditions if the conditions -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c231",
+      "number": "37(a)",
+      "text": "(a) relate only to keeping the pet at the premises; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c232",
+      "number": "37(b)",
+      "text": "(b) a re reasonable having regard to the type of pet and the\nnature of the premises; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c233",
+      "number": "37(c)",
+      "text": "(c) a re stated in the written approval given to the tenant under\nclause 36(3).\n(2) Without limiting subclause (1)(b), the following conditions of the\nlessor's approval are taken to be reasonable -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c234",
+      "number": "37(a)",
+      "text": "(a) if the pet is not a type of pet ordinarily kept inside -\na condition requiring the pet to be kept outside at\nthe premises;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c235",
+      "number": "37(b)",
+      "text": "(b) i f the pet is capable of carrying parasites that could infest\nthe premises - a condition requiring the premises to be\nprofessionally fumigated at the end of the tenancy;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c236",
+      "number": "37(c)",
+      "text": "(c) i f the pet is allowed inside the premises - a condition\nrequiring carpets in the premises to be professionally\ncleaned at the end of the tenancy.\n(3) A condition of the lessor's approval to keep a pet at the\npremises is void if the condition -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c237",
+      "number": "37(a)",
+      "text": "(a) would have the effect of the lessor contravening section\n171 or 172; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c238",
+      "number": "37(b)",
+      "text": "(b) w ould, as a term of this agreement, be void under\nsection 173; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c239",
+      "number": "37(c)",
+      "text": "(c) w ould increase the rent or rental bond payable by the\ntenant; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c240",
+      "number": "37(d)",
+      "text": "(d) w ould require any form of security from the tenant.\n\n(4) F or subclause (2), the premises are professionally fumigated,\nand carpets are professionally cleaned, if the fumigation\nand cleaning are done to a standard ordinarily achieved by\nbusinesses selling those services.\nDivision 7 Restrictions on transfer or\nsubletting by tenant",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c241",
+      "number": "38",
+      "text": "38 General - ss 238 and 240\n(1) Subject to clause 39, the tenant may transfer all or a part of the\ntenant's interest under this agreement, or sublet the premises,\nonly if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c242",
+      "number": "38(a)",
+      "text": "(a) the lessor agrees in writing to the transfer or subletting; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c243",
+      "number": "38(b)",
+      "text": "(b) the transfer or subletting is made under an order of the\ntribunal.\n(2) The lessor must act reasonably in failing to agree to the transfer\nor subletting.\n(3) The lessor is taken to act unreasonably in failing to agree to\nthe transfer or subletting if the lessor acts in a capricious or\nretaliatory way.\n(4) The lessor or the lessor's agent must not require the tenant\nto pay, or accept from the tenant, an amount for the lessor's\nagreement to a transfer or subletting by the tenant, other than\nan amount for the reasonable expenses incurred by the lessor\nin agreeing to the transfer or subletting.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c244",
+      "number": "39",
+      "text": "39 State assisted lessors or employees of lessor -\ns 237\n(1) This clause applies if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c245",
+      "number": "39(a)",
+      "text": "(a) the lessor is the State; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c246",
+      "number": "39(b)",
+      "text": "(b) the lessor is an entity receiving assistance from the State\nto supply rented accommodation; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c247",
+      "number": "39(c)",
+      "text": "(c) the tenant's right to occupy the premises is given under the\ntenant's terms of employment.\n(2) The tenant may transfer the whole or part of the tenant's interest\nunder this agreement, or sublet the premises, only if the lessor\nagrees in writing to the transfer or subletting.\nDivision 8 When agreement ends",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c248",
+      "number": "40",
+      "text": "40 Ending of agreement - s 277\n(1) This agreement ends only if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c249",
+      "number": "40(a)",
+      "text": "(a) the lessor and tenant agree, in a separate written document,\nto end this agreement; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c250",
+      "number": "40(b)",
+      "text": "(b) t he lessor gives a notice to leave premises to the tenant\nunder section 326 and the tenant hands over vacant\npossession of the premises to the lessor on or after the\nhandover day stated in the notice; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c251",
+      "number": "40(c)",
+      "text": "(c) t he tenant gives a notice of intention to leave premises to\nthe lessor under section 327 and hands over vacant\npossession of the premises to the lessor on or after the\nhandover day stated in the notice; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c252",
+      "number": "40(d)",
+      "text": "(d) t he tenant vacates, or is removed from, the premises after\nreceiving a notice from a mortgagee or appointed person\nunder section 317; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c253",
+      "number": "40(e)",
+      "text": "(e) the tenant abandons the premises and the period for which\nthe tenant paid rent has ended; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c254",
+      "number": "40(f)",
+      "text": "(f) the tribunal makes an order terminating this agreement.\n(2) Also, this agreement ends for a sole tenant if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c255",
+      "number": "40(a)",
+      "text": "(a) the tenant gives the lessor a notice ending tenancy interest\nand hands over vacant possession of the premises; or\nN ote - See chapter 5, part 1, division 3, subdivision 2A of the\nAct for the obligations of the lessor and tenant relating to a notice\nending tenancy interest.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c256",
+      "number": "40(b)",
+      "text": "(b) the tenant dies.\nNote - See section 324A for when this agreement ends if a sole\ntenant dies.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c257",
+      "number": "41",
+      "text": "41 Condition premises must be left in - s 188\n(1) At the end of the tenancy, the tenant must leave the premises,\nas far as possible, in the same condition they were in at the\nstart of the tenancy, fair wear and tear excepted.\nExamples of what may be fair wear and tear -\n• wear that happens during normal use\n• changes that happen with ageing\n(2) The tenant's obligation mentioned in subclause (1) does not\napply to the extent the obligation would have the effect of\nrequiring the tenant to repair, or compensate the lessor for,\ndamage to the premises caused by an act of domestic violence\nexperienced by the tenant.\nFor more information visit the Domestic violence in a rental\nproperty webpage on the RTA website.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c258",
+      "number": "42",
+      "text": "42 Keys\nAt the end of the tenancy, the tenant must return to the lessor all\nkeys for the premises.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c259",
+      "number": "43",
+      "text": "43 Tenant's forwarding address - s 205\n(1) When handing over possession of the premises, the tenant\nmust, if the lessor or lessor's agent asks the tenant in writing\nto state the tenant's new residential address, tell the lessor or\nlessor's agent the tenant's new residential address.\n(2) H owever, subclause (1) does not apply if -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c260",
+      "number": "43(a)",
+      "text": "(a) t he tenant has a reasonable excuse for not telling the lessor or\nlessor's agent the new address; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c261",
+      "number": "43(b)",
+      "text": "(b) a fter experiencing domestic violence, the tenant ended the\ntenant's interest in this agreement, under chapter 5, part 1,\ndivision 3, subdivision 2A of the Act.\nFor more information visit the Domestic violence in a rental\nproperty webpage on the RTA website.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c262",
+      "number": "44",
+      "text": "44 Exit condition report - s 66\n(1) The tenant must, on or before the day this agreement ends,\nprepare and sign a condition report for the premises in the\napproved form.\nNote - For the approved form for the condition report, see the\ninformation statement.\n(2) As soon as practicable after this agreement ends, the tenant\nmust give 1 copy of the condition report to the lessor or\nlessor's agent.\nExample of what might be as soon as practicable - when the tenant\nreturns the keys to the premises to the lessor or the lessor's agent\n(3) The lessor or the lessor's agent must, within 3 business days\nafter receiving the copy of the condition report -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c263",
+      "number": "44(a)",
+      "text": "(a) sign the copy; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c264",
+      "number": "44(b)",
+      "text": "(b) if the lessor or lessor's agent does not agree with the report\n- show the parts of the report the lessor or lessor's agent\ndisagrees with by marking the copy in an appropriate way;\nand",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c265",
+      "number": "44(c)",
+      "text": "(c) if the tenant has given a forwarding address to the lessor\nor lessor's agent - make a copy of the report and return it to\nthe tenant at the address.\n(4) The lessor or lessor's agent must keep a copy of the condition\nreport signed by both parties for at least 1 year after this agreement\nends.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c266",
+      "number": "45",
+      "text": "45 Goods or documents left behind on premises -\nss 363 and 364\n(1) The tenant must take all of the tenant's belongings from the\npremises at the end of the tenancy.\n(2) T he lessor may not treat belongings left behind as the lessor's own\nproperty but must deal with them under sections 363 and 364.\n\nDivision 9 Miscellaneous",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c267",
+      "number": "46",
+      "text": "46 Supply of goods and services - s 171\n(1) The lessor or the lessor's agent must not require the tenant to\nbuy goods or services from the lessor, the lessor's agent or a\nperson nominated by the lessor or lessor's agent.\n(2) Subclause (1) does not apply to -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c268",
+      "number": "46(a)",
+      "text": "(a) a requirement about a service charge; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c269",
+      "number": "46(b)",
+      "text": "(b) a condition of an approval to keep a pet if the condition -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c270",
+      "number": "46(b)(i)",
+      "text": "(i) requires the carpets to be cleaned, or the premises to be\nfumigated, at the end of the tenancy; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c271",
+      "number": "46(b)(ii)",
+      "text": "(ii) c omplies with clause 37; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c272",
+      "number": "46(b)(iii)",
+      "text": "(iii) d oes not require the tenant to buy cleaning or fumigation\nservices from a particular person or business.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c273",
+      "number": "47",
+      "text": "47 Lessor's agent - s 206\n(1) The name and address for service of the lessor's agent is stated\nin item 3.\n(2) U nless a special term provides otherwise, the lessor's agent may -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c274",
+      "number": "47(a)",
+      "text": "(a) stand in the lessor's place in any application to the tribunal\nby the lessor or the tenant; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c275",
+      "number": "47(b)",
+      "text": "(b) do any thing else the lessor may do, or is required to do,\nunder this agreement.\nNote - See also sections 24 and 25.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c276",
+      "number": "48",
+      "text": "48 Notices\n(1) A notice under this agreement must be written and, if there is\nan approved form for the notice, in the approved form.\n(2) A notice from the tenant to the lessor may be given to the\nlessor's agent.\n(3) A notice may be given to a relevant party -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c277",
+      "number": "48(a)",
+      "text": "(a) by giving it to the relevant party personally; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c278",
+      "number": "48(b)",
+      "text": "(b) i f an address for service for the relevant party is stated in item\n1, 2 or 3 - by leaving it at the address or sending it by prepaid\npost as a letter to the address; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c279",
+      "number": "48(c)",
+      "text": "(c) if an electronic address for a type of electronic\ncommunication for the relevant party is stated in item 1,\n2 or 3 and item 4 indicates that a notice may be given by\nthat type of electronic communication - by sending it by\nelectronic communication to the electronic address in\naccordance with the Electronic Transactions (Queensland)\nAct 2001.\nExamples of types of electronic communication -\nemail, facsimile, text message\n(4) If no address for service is stated in item 2 for the tenant, the\ntenant's address for service is taken to be the address of the\npremises.\n(5) A relevant party may change their address for service or\nelectronic address only by giving notice to each other relevant\nparty of their new address for service or a new electronic\naddress.\n(6) On the giving of a notice of a new address for service or new\nelectronic address for a relevant party, the address for service or\nelectronic address stated in the notice is taken to be the relevant\nparty's address for the relevant item in this agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c280",
+      "number": "48(c)",
+      "text": "(7) A relevant party may withdraw their consent to notices being\ngiven to them by electronic communication, or to a specific\nelectronic address, only by giving notice to each other relevant\nparty that notices are no longer to be given to the relevant\nparty electronically, or to that electronic address.\n(8) Unless the contrary is proved -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c281",
+      "number": "48(a)",
+      "text": "(a) a notice left at an address for service is taken to have been\nreceived by the person to whom the address relates when\nthe notice was left at the address; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c282",
+      "number": "48(b)",
+      "text": "(b) a notice sent by post is taken to have been received by the\nperson to whom it was addressed when it would have been\ndelivered in the ordinary course of post; and",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c283",
+      "number": "48(c)",
+      "text": "(c) a notice sent by electronic communication to an\nelectronic address is taken to have been received by the\nrecipient -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c284",
+      "number": "48(c)(i)",
+      "text": "(i) if the type of electronic communication is email -\nwhen the email enters the recipient's email server; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c285",
+      "number": "48(c)(ii)",
+      "text": "(ii) if the type of electronic communication is facsimile\n- when the sender's facsimile machine produces a\ntransmission report indicating all pages of the notice\nhave been successfully sent; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c286",
+      "number": "48(c)(iii)",
+      "text": "(iii) otherwise - at the time stated in the Electronic\nTransactions (Queensland) Act 2001, section 24.\n(9) In this clause -\nrelevant party means -",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c287",
+      "number": "48(a)",
+      "text": "(a) the lessor; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c288",
+      "number": "48(b)",
+      "text": "(b) the tenant; or",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c289",
+      "number": "48(c)",
+      "text": "(c) if there is an agent of the lessor - the lessor's agent.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c290",
+      "number": "Part 3",
+      "text": "Part 3 Special terms Insert any special terms here and/or attach a separate list if required. See clause 2(3) to 2(5)\nThe tenant/s must receive a copy of the information statement (Form 17a) and a copy of any applicable by-laws if copies have not\npreviously been given to the tenant/s. Do not send to the RTA-give this form to the tenant/s, keep a copy for your records.\nOther languages: You can access a free interpreter service by calling the RTA on 1300 366 311\n(Monday to Friday, 8:30am to 5:00pm).\nSignature of lessor/agent Signature of tenant 1\nName/trading name Print name\nSignature Signature\nDate Date\nSignature of tenant 2 Signature of tenant 3\nPrint name Print name\nSignature Signature\nDate Date",
+      "tags": [],
+      "annotated": false
+    }
+  ]
+}

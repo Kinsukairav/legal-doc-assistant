@@ -43,7 +43,13 @@ _PAGE_NUMBER_PATTERNS: tuple[re.Pattern[str], ...] = (
 )
 
 _BARE_PAGE_NUM_RE = re.compile(r"^\d{1,4}$")
+_INLINE_PAGE_MARKER_RE = re.compile(r"\bpage\s+\d+(?:\s*(?:of|/)\s*\d+)?\b", re.IGNORECASE)
 _DEHYPHENATE_RE = re.compile(r"([A-Za-z]{2,})-\n[ \t]*([a-z]{2,})")
+
+
+def _header_footer_key(line: str) -> str:
+    """Canonicalize variable page-number markers when matching repeated headers/footers."""
+    return _INLINE_PAGE_MARKER_RE.sub("page <n>", line)
 
 
 def _normalize_unicode(text: str) -> str:
@@ -68,18 +74,18 @@ def _is_standalone_page_number(line: str, is_edge: bool = False) -> bool:
 
 
 def _detect_repeated_lines(normalized_pages: list[list[str]]) -> set[str]:
-    """Find non-empty lines appearing on strictly more than 50% of pages."""
+    """Find non-empty line keys appearing on strictly more than 50% of pages."""
     num_pages = len(normalized_pages)
     if num_pages < 2:
         return set()
 
     page_counts: Counter[str] = Counter()
     for lines in normalized_pages:
-        unique_lines = {ln for ln in lines if ln}
-        page_counts.update(unique_lines)
+        unique_keys = {_header_footer_key(ln) for ln in lines if ln}
+        page_counts.update(unique_keys)
 
     threshold = num_pages / 2.0
-    return {line for line, count in page_counts.items() if count > threshold}
+    return {key for key, count in page_counts.items() if count > threshold}
 
 
 def clean_pages(pages: list[str]) -> str:
@@ -117,7 +123,7 @@ def clean_pages(pages: list[str]) -> str:
                 if kept_lines and kept_lines[-1] != "":
                     kept_lines.append("")
                 continue
-            if line in repeated_lines:
+            if _header_footer_key(line) in repeated_lines:
                 continue
             is_edge = idx == first_ne or idx == last_ne
             if _is_standalone_page_number(line, is_edge=is_edge):

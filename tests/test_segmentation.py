@@ -176,3 +176,53 @@ def test_analyze_cli_json_output() -> None:
     assert payload["clause_count"] == 15
     assert len(payload["clauses"]) == 15
     assert payload["clauses"][8]["number"] == "3.2(a)"
+
+
+def test_segment_real_world_layouts_and_preamble_preservation() -> None:
+    """Segmenter preserves substantial preambles, alpha/roman/bare headings, wrapped caps, and max length."""
+    text = (
+        "DOCUMENT TITLE\n\n"
+        "F. No. CBIC-2025/01\n\n"
+        + "This introductory notice explains essential statutory context and eligibility conditions "
+        * 3
+        + "\n\n"
+        "AND\n\n"
+        "A. Acceptance of Terms\n"
+        "The user agrees to abide by these rules.\n\n"
+        "1 Date of agreement\n"
+        "Entered on the effective date.\n\n"
+        "I. PURPOSE AND SCOPE\n"
+        "Applies to all registered taxpayers.\n\n"
+        "SITUATIONS WHERE THE AUTOMATIC STAY\n"
+        "MAY NOT BE IN EFFECT\n"
+        "Proceedings continue if an exception applies.\n\n"
+        "2. Bullet Rules\n"
+        + "\n".join(f"Requirement line {idx} covering obligations and compliance steps" for idx in range(40))
+    )
+
+    clauses = segment_clauses(text)
+    nums = [c.number for c in clauses]
+    assert "F" not in nums
+    assert "A" in nums
+    assert "1" in nums
+    assert "I" in nums
+    assert any("introductory notice" in c.text for c in clauses if c.number is None)
+    assert all(c.heading != "AND" for c in clauses)
+    wrapped = [c for c in clauses if "Proceedings continue" in c.text]
+    assert len(wrapped) == 1
+    assert wrapped[0].heading == "SITUATIONS WHERE THE AUTOMATIC STAY MAY NOT BE IN EFFECT"
+    assert all(len(c.text) <= 1200 for c in clauses)
+
+
+def test_segment_single_top_title_unnumbered_uses_paragraph_fallback() -> None:
+    """Single ALL-CAPS title above unnumbered prose falls back to paragraphs."""
+    text = (
+        "CLOUDUP TERMS OF SERVICE\n\n"
+        "Binding Agreement. Use constitutes acceptance of these terms.\n\n"
+        "Privacy. See our policy for details.\n\n"
+        "Termination. Either party may stop at any time."
+    )
+    clauses = segment_clauses(text)
+    assert len(clauses) == 4
+    assert clauses[1].text.startswith("Binding Agreement.")
+    assert clauses[3].text.startswith("Termination.")

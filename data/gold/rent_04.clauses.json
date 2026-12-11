@@ -1,0 +1,363 @@
+{
+  "doc_id": "rent_04",
+  "doc_type": "rental_agreement",
+  "clauses": [
+    {
+      "id": "c1",
+      "number": null,
+      "text": "Residential Tenancy Agreement\n(Standard Form of Lease)\nNote\nThis tenancy agreement (or lease) is required for tenancies entered into on March 1, 2021 or later. It does not apply to care\nhomes, sites in mobile home parks and land lease communities, most social housing, certain other special tenancies or\nco-operative housing (see Part A of General Information).\nResidential tenancies in Ontario are governed by the Residential Tenancies Act, 2006. This agreement cannot take away a right\nor responsibility under the Residential Tenancies Act, 2006.\nUnder the Ontario Human Rights Code, everyone has the right to equal treatment in housing without discrimination or\nharassment.\nAll sections of this agreement are mandatory and cannot be changed.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c2",
+      "number": "1",
+      "text": "1. Parties to the Agreement\nResidential Tenancy Agreement between:\nLandlord(s)\nLandlord's Legal Name\nNote:\nSee Part B in General Information\nand Tenant(s)\nLast Name First Name\nLast Name First Name\nLast Name First Name\nLast Name First Name",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c3",
+      "number": "2",
+      "text": "2. Rental Unit\nThe landlord will rent to the tenant the rental unit at:\nUnit (e.g., unit 1 or basement unit) Street Number Street Name\nCity/Town Province Postal Code\nNumber of vehicle parking spaces and description (e.g., indoor/outdoor, location)\nThe rental unit is a unit in a condominium.\nYes No\nIf yes, the tenant agrees to comply with the condominium declaration, by-laws and rules, as provided by the landlord.\n2229E (2020/12) © Queen's Printer for Ontario, 2020 Disponible en français Page 1 of 14",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c4",
+      "number": "3",
+      "text": "3. Contact Information\nAddress for Giving Notices or Documents to the Landlord\nUnit Street Number Street Name PO Box\nCity/Town Province Postal Code/ZIP Code\nBoth the landlord and tenant agree to receive notices and documents by email, where allowed by the Landlord and Tenant\nBoard's Rules of Procedure.\nYes No\nIf yes, provide email addresses:\nThe landlord is providing phone and/or email contact information for emergencies or day-to-day communications:\nYes No\nIf yes, provide information:\nNote:\nSee Part B and E in General Information",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c5",
+      "number": "4",
+      "text": "4. Term of Tenancy Agreement\nThis tenancy starts on:\nDate (yyyy/mm/dd)\nThis tenancy agreement is for: (select an option below and fill in details as needed)\na fixed length of time ending on:\nDate (yyyy/mm/dd)\na monthly tenancy\nother (such as daily, weekly, please specify):\nNote:\nThe tenant does not have to move out at the end of the term. See Parts C and D in General Information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c6",
+      "number": "5",
+      "text": "5. Rent\na) Rent is to be paid on the (e.g., first, second, last) day of each (select one):\nMonth\nOther (e.g., weekly)\nb) The tenant will pay the following rent:\nBase rent for the rental unit\nParking (if applicable)\nOther services and utilities (specify if applicable):\nTotal Rent (Lawful Rent)\n\nThis is the lawful rent for the unit, subject to any rent increases allowed under the Residential Tenancies Act, 2006. For\nexample, the landlord and tenant may agree to a seasonal rent increase for additional services of air conditioning or a block\nheater plug-in. This amount does not include any rent discounts (see Section 7 and Part G in General Information).\nc) Rent is payable to:\nd) Rent will be paid using the following methods:\nNote:\nThe tenant cannot be required to pay rent by post-dated cheques or automatic payments, but can choose to do so.\ne) If the first rental period (e.g., month) is a partial period, the tenant will pay a partial rent of $ on\n. This partial rent covers the rental of the unit from to .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c7",
+      "number": "5",
+      "text": "Date (yyyy/mm/dd) Date (yyyy/mm/dd) Date (yyyy/mm/dd)\nf) If the tenant's cheque is returned because of non-sufficient funds (NSF), the tenant will have to pay the landlord's\nadministration charge of $ plus any NSF charges made by the landlord's bank.\nNote:\nThe landlord's administration charge for an NSF cheque cannot be more than $20.00",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c8",
+      "number": "6",
+      "text": "6. Services and Utilities\nThe following services are included in the lawful rent for the rental unit, as specified:\nGas Yes No\nAir conditioning Yes No\nAdditional storage space Yes No\nOn-Site Laundry Yes No No Charge Pay Per use\nGuest Parking Yes No No Charge Pay Per use\nOther Yes No\nOther Yes No\nOther Yes No\nProvide details about services or list any additional services if needed (if necessary add additional pages):\n\nThe following utilities are the responsibility of:\nElectricity Landlord Tenant\nHeat Landlord Tenant\nWater Landlord Tenant\nIf the tenant is responsible for any utilities, provide details of the arrangement, e.g. tenant sets up account with and pays the\nutility provider, tenant pays a portion of the utility costs (if necessary add additional pages):",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c9",
+      "number": "7",
+      "text": "7. Rent Discounts\nSelect one:\nThere is no rent discount.\nor\nThe lawful rent will be discounted as follows:\nProvide description of rent discount (if necessary add additional pages):\nNote:\nSee Part G in General Information for what types of discounts are allowed.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c10",
+      "number": "8",
+      "text": "8. Rent Deposit\nSelect one:\nA rent deposit is not required.\nor\nThe tenant will pay a rent deposit of $ . This can only be applied to the rent for the last rental period\nof the tenancy.\nNote:\nThis amount cannot be more than one month's rent or the rent for one rental period (e.g., one week in a weekly tenancy),\nwhichever is less. This cannot be used as a damage deposit. The landlord must pay the tenant interest on the rent deposit every\nyear. See Part H in General Information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c11",
+      "number": "9",
+      "text": "9. Key Deposit\nSelect one:\nA key deposit is not required.\nor\nThe tenant will pay a refundable key deposit of $ to cover the cost of replacing the keys, remote entry\ndevices or cards if they are not returned to the landlord at the end of the tenancy.\nIf a refundable key deposit is required, provide description and number of keys, access cards and remote entry devices:\nNote:\nThe key deposit cannot be more than the expected replacement cost. See Part H in General Information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c12",
+      "number": "10",
+      "text": "10. Smoking\nUnder provincial law, smoking is not allowed in any indoor common areas of the building. The tenant agrees to these additional\nrules on smoking:\nSelect one:\nNone\nor\nSmoking rules\nProvide description of smoking rules (if necessary add additional pages):\nNote:\nIn making and enforcing smoking rules, the landlord must follow the Ontario Human Rights Code. See Parts M and S in General\nInformation.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c13",
+      "number": "11",
+      "text": "11. Tenant's Insurance\nSelect one:\nThere are no tenant insurance requirements.\nor\nThe tenant must have liability insurance at all times. If the landlord asks for proof of coverage, the tenant must provide it.\nIt is up to the tenant to get contents insurance if they want it.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c14",
+      "number": "12",
+      "text": "12. Changes to the Rental Unit\nThe tenant may install decorative items, such as pictures or window coverings. This is subject to any reasonable restrictions set\nout in the additional terms under Section 15.\nThe tenant cannot make other changes to the rental unit without the landlord's permission.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c15",
+      "number": "13",
+      "text": "13. Maintenance and Repairs\nThe landlord must keep the rental unit and property in good repair and comply with all health, safety and maintenance standards.\nThe tenant must repair or pay for any undue damage to the rental unit or property caused by the wilful or negligent conduct of\nthe tenant, the tenant's guest or another person who lives in the rental unit.\nThe tenant is responsible for ordinary cleanliness of the rental unit, except for any cleaning the landlord agreed to do.\nNote:\nSee Part J in General Information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c16",
+      "number": "14",
+      "text": "14. Assignment and Subletting\nThe tenant may assign or sublet the rental unit to another person only with the consent of the landlord. The landlord cannot\narbitrarily or unreasonably withhold consent to a sublet or potential assignee.\nNote:\nThere are additional rules if the tenant wants to assign or sublet the rental unit. See Part P in General Information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c17",
+      "number": "15",
+      "text": "15. Additional Terms\nLandlords and tenants can agree to additional terms. Examples may include terms that:\n• Require the landlord to make changes to the unit before the tenant moves in, and\n• Provide rules for use of common spaces and/or amenities.\nThese additional terms should be written in plain language and clearly set out what the landlord or tenant must or must not do to\ncomply with the term. If typed, the additional terms should be in a font size that is at least 10 points.\nAn additional term cannot take away a right or responsibility under the Residential Tenancies Act, 2006.\nIf a term conflicts with the Residential Tenancies Act, 2006 or any other terms set out in this form, the term is void (not valid or\nlegally binding) and it cannot be enforced.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c18",
+      "number": "15",
+      "text": "Some examples of void and unenforceable terms include those that:\n• Do not allow pets (however, the landlord can require the tenant to comply with condominium rules, which may prohibit\ncertain pets),\n• Do not allow guests, roommates, any additional occupants,\n• Require the tenant to pay deposits, fees or penalties that are not permitted under the Residential Tenancies Act 2006\n(e.g., damage or pet deposits, interest on rent arrears), and\n• Require the tenant to pay for all or part of the repairs that are the responsibility of the landlord.\nSee General Information for more details.\nThe landlord and tenant may want to get legal advice before agreeing to any additional terms.\nSelect one:\nThere are no additional terms.\nor\nThis tenancy agreement includes an attachment with additional terms that the landlord and tenant agreed to.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c19",
+      "number": "16",
+      "text": "16. Changes to this Agreement\nAfter this agreement is signed, it can be changed only if the landlord and tenant agree to the changes in writing.\nNote:\nThe Residential Tenancies Act, 2006 allows some rent increases and requires some rent reductions without agreement between\nthe landlord and tenant. See Part I in General Information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c20",
+      "number": "17",
+      "text": "17. Signatures\nBy signing this agreement, the landlord(s) and the tenant(s) agree to follow its terms. The landlord(s) or tenant(s) can sign this\nlease electronically if they both agree.\nUnless otherwise agreed in the additional terms under Section 15, if there is more than one tenant, each tenant is responsible for\nall tenant obligations under this agreement, including the full amount of rent.\nLandlord(s):\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nTenant(s):\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nName Signature Date (yyyy/mm/dd)\nNote:\nAll of the landlords and tenants listed on the first page in Section 1 (Parties to the Agreement) must sign here. The landlord must\ngive a copy of this agreement to the tenant within 21 days after the tenant signs it.\n\nAppendix: General Information\nThis Appendix sets out basic information for landlords and tenants.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c21",
+      "number": "17",
+      "text": "It is not intended as legal advice, and it is not an official\ninterpretation of the Residential Tenancies Act, 2006 (the Act). Please refer to the Act for the specific rules.\nThe Landlord and Tenant Board also provides information about landlords' and tenants' rights and responsibilities under the Act.\nLandlord and Tenant Board:\nToll free: 1-888-332-3234\nToronto area: 416-645-8080\nTTY: Bell Relay Service at 1-800-855-0511\nWebsite: www.tribunalsontario.ca/ltb/",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c22",
+      "number": "A",
+      "text": "A. When to Use This Form\nThis form (standard form of lease) must be used for most residential tenancy agreements (leases).\nThis form should not be used for:\n• care homes,\n• sites in mobile home parks or land lease communities,\n• social and supportive housing that is exempt from the rent increase guideline (see the regulation under the Act for\nspecific exemptions),\n• member units in co-operative housing, and\n• any other accommodation that is exempt from the Act (see Section 5 of the Act).",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c23",
+      "number": "B",
+      "text": "B. Change of Landlord\nA new landlord has the same rights and duties as the previous landlord. A new landlord must follow all the terms of this\nagreement unless the tenant and new landlord agree to other terms. A new landlord should provide the tenant with their legal\nname and address.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c24",
+      "number": "C",
+      "text": "C. Renewing a Tenancy Agreement (Part V of the Act)\nIf the landlord and tenant agree that the tenancy will last for a specific period of time, this is called a fixed term tenancy. This is\nbecause both the start and end date are set out in the tenancy agreement.\nThe end of an agreement does not mean the tenant has to move out or sign a renewal or new agreement in order to stay. The\nrules of the agreement will still apply and the tenant still has the right to stay:\n• as a monthly tenant, if the agreement was for a fixed term or monthly tenancy,\n• as a weekly tenant, if the agreement was for a weekly tenancy, or\n• as a daily tenant, if the agreement was for a daily tenancy.\nThe landlord and tenant can also agree to renew the agreement for another fixed term or enter into a new agreement. In any\ncase, changes to the rent must follow the rules under the Act (see Part I below for further information).",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c25",
+      "number": "D",
+      "text": "D. Ending the Tenancy (Part V of the Act)\nThe landlord or tenant must follow the rules of the Act when ending a tenancy.\nWhen the tenant can end the tenancy\nThe tenant can end a tenancy by giving the landlord proper notice using the appropriate Landlord and Tenant Board form. They\nmust give:\n• at least 60 days' notice if they have a monthly or fixed term tenancy, or\n• at least 28 days' notice if they have a daily or weekly tenancy.\n\nFor a fixed term tenancy, the notice cannot be effective before the last day of the fixed term. For a monthly or weekly tenancy,\nthe notice must be effective on the last day of a rental period (e.g. month or week).\nIn certain situations, a tenant who has experienced sexual or domestic violence can give 28 days' notice to end the tenancy at\nany time, even if the tenant has a fixed term agreement (e.g., one year agreement). They must use the notice form approved by\nthe Landlord and Tenant Board.\nWhen the landlord can end the tenancy\nThe landlord can only give the tenant notice to end the tenancy in certain situations. These situations are set out in the Act. The\nlandlord cannot evict the tenant unless the landlord follows the proper rules.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c26",
+      "number": "D",
+      "text": "These rules are set out in the Act. In most cases,\nthe landlord must give proper notice to end the tenancy using the right form. Forms are available on the Landlord and Tenant\nBoard's website.\nIf the landlord gives a tenant notice to end the tenancy, the tenant does not have to move out.\nThe landlord can give the tenant notice to end the tenancy in certain situations where the tenant is at fault. Examples include:\n• tenant does not pay the full rent when it is due,\n• tenant causes damage to the rental unit or building, and\n• tenant substantially interferes with the reasonable enjoyment of other tenants or the landlord.\nThe landlord may also give notice to end a tenancy in certain situations that are not the tenant's fault, but only at the end of the\nterm or rental period. In these cases, landlords must still give proper notice, and tenants may be entitled to compensation and/or\nthe right to return to the unit. Examples include:\n• landlord or purchaser needs the unit for themselves, an immediate family member, or caregiver, and\n• landlord needs to do extensive repairs or renovations that require a building permit and vacant possession of the unit.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c27",
+      "number": "D",
+      "text": "If the tenant does not move out, the landlord must apply to the Landlord and Tenant Board in order to evict the tenant. The\nLandlord and Tenant Board will hold a hearing and decide if the tenancy should end. Both the landlord and the tenant can come\nto the hearing and explain their side to the Landlord and Tenant Board. If the Landlord and Tenant Board orders an eviction, the\neviction order can only be enforced by the Sheriff (Court Enforcement Officer).\nIt is an offence for the landlord to evict a tenant without following this process. If convicted, the landlord could face a fine of up to\n$50,000 (for an individual) or $250,000 (for a corporation).\nIf the Landlord and Tenant agree to end the tenancy\nThe tenant and landlord can agree to end a tenancy at any time by using the proper Landlord and Tenant Board form. Some\nlandlords may ask the tenant to sign that form when signing the tenancy agreement (lease). In most cases, an agreement to end\na tenancy signed at the beginning of the tenancy agreement is unenforceable and the tenant does not have to move out.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c28",
+      "number": "D",
+      "text": "There is more information on how to end a tenancy and reasons for eviction in the Act and in brochures on the Landlord and\nTenant Board website.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c29",
+      "number": "E",
+      "text": "E. Giving Notices and Documents (Part XII of the Act)\nThe landlord and tenant have to deliver some official notices and other documents in writing. These notices and documents can\nbe:\n• hand delivered,\n• left in a mail box or a place where mail is ordinarily delivered, or\n• mailed (this will count as delivered five days after mailing).\nThere are also other ways to serve notices and documents. For more information, contact the Landlord and Tenant Board or see\nthe Rules of Practice on its website.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c30",
+      "number": "F",
+      "text": "F. Rent and Rent Receipts (Part VII of the Act)\nRent is the amount the tenant pays to the landlord to occupy the rental unit and receive services or facilities agreed to in this\nagreement.\nThe tenant must pay their rent on time. If they do not, the landlord can give them notice to end the tenancy.\nIf the tenant asks for a receipt for rent or any payment or deposit, the landlord must give them one for free. This also applies to a\nformer tenant who asks for a receipt within 12 months after the end of their tenancy.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c31",
+      "number": "G",
+      "text": "G. Rent Discounts (Part VII of Act)\nThe landlord can offer the tenant a discount for paying rent on or before the date it is due. This discount can be up to two per\ncent of the lawful rent.\nThe landlord can also offer rent-free periods or discounts in one of three ways:\n• Rent-free periods of up to three months within any 12-month period,\n• A discount of up to one month's rent spread evenly over eight months, or\n• A discount of up to two months' rent, with up to one month's rent spread evenly over the first seven months, and up\nto one month's rent discounted in one of the last five months.\nThese types of discounts must be agreed to in writing.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c32",
+      "number": "H",
+      "text": "H. Deposits (Part VII of the Act)\nThe landlord can only collect a deposit for the last month's rent and a refundable key deposit. The tenant does not have to\nprovide any other form of deposit, such as pet or damage deposits. If the tenant pays anything more, the tenant can apply to the\nLandlord and Tenant Board to get the money back.\nRent deposit (i.e. last month's rent): The landlord can require a rent deposit on or before the tenant enters into the tenancy\nagreement. The landlord must apply this money to the rent for the last period of the tenancy. The rent deposit must not be more\nthan one month's rent or the rent for one rental period (e.g., one week in a weekly tenancy), whichever is less.\nThe landlord must pay the tenant interest on the rent deposit every year. If the rent increases after the tenant has paid a rent\ndeposit, the landlord can require the tenant to top-up the rent deposit so that it is the same as the new rent. The landlord can use\nthe interest on the rent deposit to top-up the rent deposit.\nIf the landlord is unable to let the tenant move into the rental unit, the landlord must return the deposit, unless the tenant agrees\nto rent a different unit.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c33",
+      "number": "H",
+      "text": "Key deposit: If the landlord collects a deposit for key(s), remote entry devices or cards, the landlord must return the deposit\nwhen the tenant gives back their key(s) at the end of the tenancy.\nThe landlord can charge the tenant for additional keys that the tenant requests (for example, if the tenant wants an extra key or if\nthe tenant has lost their key), but the charge cannot be more than actual cost of the keys. This is not a key deposit.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c34",
+      "number": "I",
+      "text": "I. Rent Increases and Decreases (Part VII of the Act)\nNormally, the landlord can increase the rent only once every 12 months. The landlord must use the proper Landlord and Tenant\nBoard form and give the tenant at least 90 days' notice before the rent increase is to take effect.\nGuideline Rent Increases\nIn most cases, the rent can be increased by no more than the rent increase guideline unless the Landlord and Tenant Board\napproves a rent increase above the guideline. The guideline for each year can be found on the Landlord and Tenant Board's\nwebsite. Some newer units are not subject to the rent increase guideline, including:\n• A unit in a new building, if no part of the building was occupied for residential purposes on or before November 15,\n2018;\n• A unit in a new addition to an existing building, if no part of the addition was occupied for residential purposes on or\nbefore November 15, 2018; and,\n• A new second unit in an existing house, such as a basement apartment, that was created after November 15, 2018\nand that meets the requirements set out in the Act.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c35",
+      "number": "I",
+      "text": "Rent Increases above the Guideline\nThe landlord can apply to the Landlord and Tenant Board for approval to raise the rent by more than the rent increase guideline.\nAffected tenants can oppose this application at the Landlord and Tenant Board.\nThis kind of rent increase is called an above-guideline rent increase. The Landlord and Tenant Board can allow this kind of rent\nincrease if:\n• the landlord's municipal taxes and charges have increased significantly,\n• the landlord has done major repairs or renovations, or\n• the costs of external security services (i.e. not performed by the landlord's employees) have increased, or external\nsecurity services are being provided for the first time.\nThe landlord and tenant can also agree to an above-guideline rent increase, if the landlord agrees to renovate or add a new\nservice for the tenant. Certain rules apply.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c36",
+      "number": "I",
+      "text": "Rent Reductions:\nThe landlord must reduce the rent if:\n• the municipal property tax goes down by more than 2.49 per cent, or\n• the rent was increased above the guideline to pay for repairs or renovations and the costs have been fully paid for\n(this only applies to tenants who were living in the unit when the above guideline rent increase happened).\nThe tenant can apply to the Landlord and Tenant Board to reduce their rent if:\n• municipal property taxes or charges on the rental property go down,\n• the landlord reduced or removed a service without reducing the rent, or\n• the landlord did not keep a promise they made in an agreement for a rent increase above the guideline.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c37",
+      "number": "J",
+      "text": "J. Maintenance and Repairs (Part III, IV, V and XIV of the Act)\nThe landlord must keep the rental unit and property in good repair and comply with all health, safety and maintenance standards.\nThis includes the maintenance and repair of things that came with the unit, such as appliances, and of common areas, such as\nparking lots, elevators, and hallways.\nThe tenant must pay their rent, even if they have problems with the maintenance and repair of their unit or property. If the tenant\nis having a maintenance or repair problem, the tenant should let the landlord know. If needed, the tenant can apply to the\nLandlord and Tenant Board.\nThe tenant is responsible for any damage to the rental property caused by the tenant, the tenant's guest or another person who\nlives in the rental unit. This applies to any damage caused on purpose or by not being careful enough. This does not include\ndamage that results from normal use of the rental unit over time (\"wear and tear\"). The landlord can apply to the Landlord and\nTenant Board if the tenant has not repaired such damage.\nThe tenant is responsible for ordinary cleanliness of the rental unit, except for any cleaning the landlord agreed to do.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c38",
+      "number": "K",
+      "text": "K. Vital Services (Part I and III of the Act)\n\"Vital services\" are hot or cold water, fuel, electricity, gas and heat.\nThe landlord must ensure that a rental unit has heating equipment capable of maintaining a minimum temperature of 20° Celsius\nfrom September 1 to June 15. Some municipal by-laws may have stricter requirements.\nThe landlord cannot withhold or shut off the reasonable supply of a vital service, care service or food that the landlord must\nsupply under the tenancy agreement. If a vital service is cut-off because the landlord failed to pay their bill, the landlord is\nconsidered to have withheld that service. However, if a vital service is cut-off or disconnected because the tenant failed to pay\ntheir own utility bill, the tenant cannot claim that the landlord withheld a vital service.\nThe landlord cannot deliberately interfere with the reasonable supply of any vital service, care service or food, whether or not the\nlandlord is obligated to supply it under the tenancy agreement.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c39",
+      "number": "L",
+      "text": "L. Harassment (Part III and IV of the Act)\nIt is against the law for the landlord (or anyone acting for the landlord, such as a superintendent or property manager) to harass\nthe tenant, or for the tenant to harass the landlord. If the landlord or the tenant is experiencing harassment they can apply to the\nLandlord and Tenant Board.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c40",
+      "number": "M",
+      "text": "M. Discrimination\nIf the landlord (or anyone acting for the landlord) discriminates against the tenant based on prohibited grounds of discrimination\nunder the Ontario Human Rights Code (the Code), they may be violating the tenant's rights under the Code. The Landlord and\nTenant Board may be able to consider discrimination if it relates to an application under the Residential Tenancies Act, 2006. In\nother situations, the tenant may have to take their case to the Human Rights Tribunal of Ontario.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c41",
+      "number": "N",
+      "text": "N. Landlord's Entry into Rental Unit (Part III of the Act)\nThe tenant is entitled to reasonable enjoyment of the rental unit (e.g. quiet enjoyment, reasonable privacy, freedom from\nunreasonable disturbance and exclusive use of the rental unit).\nThe landlord can enter the rental unit with 24 hours' written notice only for the following reasons:\n• make repairs,\n• inspect the unit to see if repairs are needed, if the inspection is reasonable,\n• show the rental unit to a possible buyer, insurer or mortgage lender,\n• let a real estate agent show the unit to a possible buyer,\n• have a property inspection done before converting the residential building into a condominium, or\n• for any reasonable purpose listed in the tenancy agreement.\nThe written notice must include the reason for the entry and state the date and time (between 8 a.m. and 8 p.m.) that the\nlandlord will enter the unit. With proper notice, the landlord can enter the unit when the tenant is not at home.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c42",
+      "number": "N",
+      "text": "The landlord does not need to give a notice to enter:\n• in case of emergency,\n• if the tenant consents to entry,\n• if the tenancy agreement requires the landlord to clean the unit, or\n• if the tenancy is coming to an end and the landlord wants to show the unit to a potential new tenant - the landlord\ncan only show the unit between 8:00 a.m. and 8:00 p.m. and must make a reasonable effort to let the tenant know\nwhen this will happen.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c43",
+      "number": "O",
+      "text": "O. Locks (Part III and IV of the Act)\nThe landlord cannot change the locks of the rental unit unless the landlord gives the new keys to the tenant. The tenant cannot\nchange the locks of the rental unit without the consent of the landlord.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c44",
+      "number": "P",
+      "text": "P. Assign or Sublet (Part VI of the Act)\nThe tenant may assign or sublet the rental unit to another person only with the consent of the landlord. The landlord cannot\narbitrarily or unreasonably withhold consent to a potential assignee or sublet of the rental unit.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c45",
+      "number": "1",
+      "text": "1. Assignment: In an assignment, the tenant transfers their right to occupy the rental unit to someone else. The new\nperson takes the place of the tenant, and the tenancy agreement stays the same.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c46",
+      "number": "2",
+      "text": "2. Sublet: A sublet occurs when the tenant moves out of the rental unit, lets another person (the 'sub-tenant') live\nthere until a specified date, and can return to live in the unit before the tenancy ends. The tenancy agreement and\nthe landlord-tenant relationship do not change.\nA tenant who sublets a rental unit cannot:\n• charge a higher rent than the landlord does for the rental unit,\n• collect any additional fees for subletting the rental unit, or\n• charge the sub-tenant for additional goods or services.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c47",
+      "number": "Q",
+      "text": "Q. Guests (Part III of the Act)\nThe landlord cannot stop tenants from having guests, require the tenant to notify the landlord or get the landlord's permission\nbefore having guests. The landlord cannot charge extra fees or raise the rent due to guests in the rental unit. However, the\ntenant is responsible for the behaviour of their guests.\nThe landlord cannot prevent the tenant from having a roommate, as long as municipal by-laws on occupancy standards are\nrespected.\nIf a tenant rents their whole unit to someone else (e.g. short-term rental), this person is not a \"guest\". The tenant may have to get\nthe landlord's permission.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c48",
+      "number": "R",
+      "text": "R. Pets (Part III of the Act)\nA tenancy agreement cannot prohibit animals in the rental unit or in or around the residential building.\nThere are some cases where the landlord can apply to the Landlord and Tenant Board to evict a tenant who has a pet. These\nare some common examples:\n• the pet makes too much noise, damages the unit or causes other tenants to have allergic reactions,\n• the breed or species is inherently dangerous, or\n• the rules of the condominium corporation do not allow pets.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c49",
+      "number": "S",
+      "text": "S. Smoking (Part V of the Act)\nThe Act does not discuss smoking in a rental unit. The landlord and tenant can use Section 10 of this lease to agree to either\nallow or prohibit smoking in the unit, and/or on the landlord's property.\nEven if the lease doesn't prohibit smoking, the landlord may apply to the Landlord and Tenant Board to end the tenancy if the\nsmoking:\n• substantially interferes with reasonable enjoyment of the landlord or other tenants,\n• causes undue damage,\n• impairs safety, or\n• substantially interferes with another lawful right, privilege or interest of the landlord.\nIf the tenant believes that other people smoking in their building affects their health or safety, contravenes maintenance\nstandards, or substantially interferes with their reasonable enjoyment of the rental unit, they should discuss it with their landlord\nbefore contacting the Landlord and Tenant Board.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c50",
+      "number": "T",
+      "text": "T. Smoke and Carbon Monoxide Alarms\nThe landlord must provide the rental unit with working smoke alarms and, where applicable, carbon monoxide alarms.\nThe landlord is responsible for keeping smoke and carbon monoxide alarms in working condition, which includes replacing the\nbatteries. The tenant must not disconnect or tamper with any smoke or carbon monoxide alarm and must notify the landlord\nimmediately of any alarms not working properly.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c51",
+      "number": "U",
+      "text": "U. Resolving Disputes\nThe landlord and tenant are required to follow the law. If they have problems or disagreements, the landlord and tenant should\nfirst discuss the issue and attempt to resolve it themselves. If the landlord or tenant feels that the other is not obeying the law,\nthey may contact the Landlord and Tenant Board for information about their rights and responsibilities, including whether they\nmay apply to the Landlord and Tenant Board to resolve the dispute.\n\nGuide to the Standard Lease\nwww.ontario.ca/standardlease",
+      "tags": [],
+      "annotated": false
+    }
+  ]
+}

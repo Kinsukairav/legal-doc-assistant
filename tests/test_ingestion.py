@@ -192,3 +192,68 @@ def test_clean_pages_single_page_preserved() -> None:
     """Single-page text must not be stripped by the >50% repeated-line heuristic."""
     single = ["1. Single Clause\nAll obligations remain intact."]
     assert clean_pages(single) == "1. Single Clause\nAll obligations remain intact."
+
+
+def test_clean_pages_removes_footers_with_running_page_numbers() -> None:
+    """Footers varying only by 'Page N of M' across >50% of pages are stripped."""
+    pages = [
+        "1. Term\nLease runs for 12 months.\nForm 2229E (2020/12) Page 1 of 3",
+        "2. Rent\nRent due on first day.\nForm 2229E (2020/12) Page 2 of 3",
+        "3. Deposit\nRefundable within 14 days.\nForm 2229E (2020/12) Page 3 of 3",
+    ]
+    cleaned = clean_pages(pages)
+    assert "Form 2229E" not in cleaned
+    assert "Page 2 of 3" not in cleaned
+    assert "2. Rent" in cleaned
+
+
+def _build_two_column_pdf() -> bytes:
+    """Build a synthetic 1-page PDF with full-width header and 2 prose columns."""
+    lines = ["BT", "/F1 10 Tf"]
+    # Wide title across the center (x=150..460)
+    lines.append("1 0 0 1 150 750 Tm (SYNTHETIC TWO COLUMN GOVERNMENT NOTICE HEADER) Tj")
+    # 10 rows x 5 words on left (x=40..240) and right (x=340..540)
+    for row in range(12):
+        y = 700 - row * 22
+        ltxt = f"Left column line {row + 1} obligation applies to tenant"
+        rtxt = f"Right column line {row + 1} penalty applies after deadline"
+        lines.append(f"1 0 0 1 40 {y} Tm ({ltxt}) Tj")
+        lines.append(f"1 0 0 1 340 {y} Tm ({rtxt}) Tj")
+    lines.append("ET")
+    stream_bytes = "\n".join(lines).encode("latin-1")
+
+    objs = [
+        b"1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n",
+        b"2 0 obj\n<< /Type /Pages /Kids [4 0 R] /Count 1 >>\nendobj\n",
+        b"3 0 obj\n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>\nendobj\n",
+        (
+            b"4 0 obj\n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] "
+            b"/Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>\nendobj\n"
+        ),
+        (
+            f"5 0 obj\n<< /Length {len(stream_bytes)} >>\nstream\n".encode("ascii")
+            + stream_bytes
+            + b"\nendstream\nendobj\n"
+        ),
+    ]
+    body = bytearray(b"%PDF-1.4\n")
+    offs = []
+    for o in objs:
+        offs.append(len(body))
+        body.extend(o)
+    xref = len(body)
+    body.extend(f"xref\n0 {len(objs) + 1}\n0000000000 65535 f \n".encode("ascii"))
+    for off in offs:
+        body.extend(f"{off:010d} 00000 n \n".encode("ascii"))
+    body.extend(
+        f"trailer\n<< /Size {len(objs) + 1} /Root 1 0 R >>\nstartxref\n{xref}\n%%EOF\n".encode("ascii")
+    )
+    return bytes(body)
+
+
+def test_extract_pdf_two_column_reading_order() -> None:
+    """Two-column PDF pages extract left column completely before right column."""
+    pages = extract_pages(_build_two_column_pdf(), "two_col.pdf")
+    assert len(pages) == 1
+    txt = pages[0]
+    assert txt.index("Left column line 12") < txt.index("Right column line 1 ")

@@ -1,0 +1,342 @@
+{
+  "doc_id": "gov_03",
+  "doc_type": "government_notice",
+  "clauses": [
+    {
+      "id": "c1",
+      "number": "1",
+      "text": "1. Overview",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c2",
+      "number": "1.1",
+      "text": "1.1 What this notice is about\nThis notice explains how to:\namend your VAT records if you discover they contain errors\ncorrect errors you discover on VAT Returns you've already sent to us\nclaim a refund if you've overpaid VAT , or not claimed enough credit on a return\nclaim a refund of VAT if you disagree with our decision on the VAT treatment of a supply\nclaim a refund of VAT if our practices in relation to VAT are being challenged in the court",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c3",
+      "number": "1.2",
+      "text": "1.2 How we can help you to get your VAT Returns right the first time\nErrors on your VAT Return can prove costly to you and us. If you do not correct errors, you could be liable to a penalty and interest.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c4",
+      "number": "2",
+      "text": "2. Errors found in records",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c5",
+      "number": "2.1",
+      "text": "2.1 If you find errors in your VAT records\nIf you find errors in your VAT records, you'll need to correct them. Read section 2.2 for an explanation on how to correct errors.\nIf you've made an error on a VAT Return you've already sent to us, read section 4 to find out how to correct the error.\n\nIf you deliberately fail to correct an under-declaration of VAT, you may be liable to a penalty or even criminal prosecution.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c6",
+      "number": "2.2",
+      "text": "2.2 If you record or work out your VAT incorrectly\nIf you find an error in your business records before submitting your VAT Return, you can correct this by amending your records.\nKeep a clear note to show the reason for the error and include the correct figure in your VAT account for the same period. The correct figure will then work its way through to your VAT Return.\nIf you've already submitted your VAT Return, you should follow the correction process in section 4.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c7",
+      "number": "3",
+      "text": "3. Errors on invoices",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c8",
+      "number": "3.1",
+      "text": "3.1 If the wrong amount of VAT was shown on an invoice\nThis section does not apply if there's been a change in the consideration for the supply. For example, if the price has changed and consequently the amount of VAT has also changed. You can find more information in section 18 of VAT Notice 700 .\nIf the wrong amount of VAT was shown on an invoice, this section explains how you can correct it.\nFor example, if you've:\nmade a mistake in working out the tax value or the VAT element of the supply\ncharged VAT on a supply, but no VAT was due",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c9",
+      "number": "3.2",
+      "text": "3.2 Invoices you've issued\nIf the amount of VAT on a VAT invoice you have issued is:\nhigher than the amount properly due, then you must account for the higher amount in your records, unless you correct the error with your customer by issuing a credit note\nlower than the amount properly due, then you must account for the correct amount of VAT due whether or not you correct the error with your customer (for example, by issuing a supplementary invoice for the amount undercharged)\nYou can find more information on credit notes in sections 18 and 19 of VAT Notice 700 .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c10",
+      "number": "3.3",
+      "text": "3.3 Invoices you've received\nIf the amount of VAT shown on an invoice you received is:\ntoo high, then you must go back to your supplier for a replacement invoice reducing the amount of VAT charged\ntoo low, then you must go back to your supplier for a replacement invoice increasing the amount of VAT charged\nIf the amount of VAT shown on an invoice you received is incorrect and your VAT return is due you must:\nsubmit the return accounting for the amount of VAT shown on the invoice\nnot adjust the VAT\nYou can adjust your next VAT return if both the following apply:\nyou've received relevant documentation, like a credit note or replacement invoice\nthis is within the error correction limits described in section 4",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c11",
+      "number": "4",
+      "text": "4. Correcting VAT errors on a return already submitted",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c12",
+      "number": "4.1",
+      "text": "4.1 Penalties for errors\n\nYou'll face penalties for any errors in your return that are careless or deliberate. You will not need to pay a penalty if you make an error despite taking reasonable care.\nAn error is careless if you fail to take the care and attention that could be expected from a reasonable person in the circumstances.\nIf you discover an error after making a return that was neither careless or deliberate when you sent it to HMRC, you must take steps to correct it. If you do not, we'll treat the error as careless.\nIf you can correct an error that you made despite taking reasonable care using method 1 (read section 4.3), you will not need to make a disclosure to HMRC.\nIf you correct a careless error using method 1, you must tell us about it, regardless of its size or value, to receive a lower penalty. The penalty will be lower if you tell us about an error before you have reason to believe that we've found out about it.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c13",
+      "number": "4.1",
+      "text": "If you've adjusted an error under method 1, but you're not sure whether HMRC would consider it careless, you can still either:\nsend us an error correction notification\nwrite to us to make a disclosure\nYou must notify HMRC about any deliberate errors, in writing, or using an error correction notification under method 2 (read section 4.4). You should provide a description of the error, explaining how and why it happened. You must also include the full amount of the inaccuracy. You can continue on a separate sheet if necessary.\nIf you send a letter, it should contain the same information you'd need to include on an error correction notification. You must also tell us that you've made the adjustment on your return.\nLate payment interest will apply if an error means that you did not pay all the VAT payable by the due date for the VAT period. Learn more about VAT penalties and interest .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c14",
+      "number": "4.2",
+      "text": "4.2 Methods for correcting errors\nThere are 2 methods for correcting errors.\nMethod 1 is for either:\nerrors of a net value that do not exceed £10,000\nerrors of a net value between £10,000 and £50,000 that do not exceed the limit described in section 4.3\nMethod 2 is for either:\nerrors of a net value between £10,000 and £50,000 that exceed the limit in section 4.3\nnet errors greater than £50,000\nYou can also choose to use method 2 to report errors of any size.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c15",
+      "number": "4.3",
+      "text": "4.3 Method 1\nYou can use this method to adjust your VAT account, if you've accounted for too much or too little tax and include the value of that adjustment on your current VAT Return, as long as the:\nnet value of errors found on previous returns does not exceed £10,000\nnet value of errors found on previous returns is between £10,000 and £50,000 but does not exceed 1% of the box 6 (net outputs) VAT Return declaration due for the return period in which you discover the errors\nWork out the net value of VAT errors on previous returns, by calculating the:\ntotal amount due to us, if any\ntotal amount due to you, if any\nIf the difference between the 2 figures is greater than £10,000 and exceeds 1% of the box 6 (net outputs) VAT Return declaration due for the current return period during which you discovered the error, you must use method 2.\nYou must always use method 2 if the net errors exceed £50,000 or if you made the errors on previous returns deliberately.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c16",
+      "number": "4.3",
+      "text": "Correcting errors using method 1 is not a disclosure for the purposes of the penalty rules described in section 4.1. If you consider that the error corrected using method 1 was a result of careless conduct you will not be able to gain the maximum reduction of the penalty unless you also tell us separately in writing, either by letter or by completion of an error correction notification, about both:\nthe error\nyour grounds for seeking a reduction to the penalty\nThis will be an unprompted or prompted disclosure depending on the circumstances.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c17",
+      "number": "4.4",
+      "text": "4.4 Method 2\nYou must use this method and notify HMRC separately of the error if the:\nnet value of errors found on previous returns is between £10,000 and £50,000 and exceeds 1% of the box 6 (net outputs) VAT Return declaration due for the current return period during which you discovered the error\nnet value of errors found on previous returns is greater than £50,000\nyou made the errors on previous returns deliberately\nYou can also use this method for errors of any size which are below the limits in section 4.3, instead of a method 1 error correction.\n\nIf you're not sure which method to use, you can check how to tell HMRC about VAT Return errors .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c18",
+      "number": "4.5",
+      "text": "4.5 How to tell HMRC about an error\nYou can report errors to HMRC online . You'll need to include the following information:\nhow each error arose\nthe VAT accounting period in which it occurred\nif it was an input tax or output tax error\nthe VAT underdeclared or overdeclared in each VAT period\nhow you worked out the VAT underdeclared or overdeclared\nwhether any of the errors resulted in you paying us an amount that was not due\nthe total amount to be adjusted\nIf you're making a refund claim, we can only accept it if you provide all this information.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c19",
+      "number": "4.6",
+      "text": "4.6 If you cannot use the online service\nNotifications in writing must include your VAT registration number. Send them to the VAT Error Correction Team by post at:",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c20",
+      "number": null,
+      "text": "BT VAT\nHMRC\nBX9 1WR\nYou can also contact us by:\ntelephone: 0300 200 3700\nemail: inbox.btcnevaterrorcorrection@hmrc.gov.uk",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c21",
+      "number": "4.7",
+      "text": "4.7 The time limit for correcting errors\nThe time limit for error corrections is 4 years from the:\nend of the prescribed accounting period in which the error occurred for under-declared and over-declared output tax and over-claimed input tax\ndue date of the return for the prescribed accounting period in which the error occurred for under claimed input tax\nThere are 2 exceptions:\ntime of supply (tax point errors) where you've declared an amount of VAT on the return that immediately precedes or follows the return for which the amount was due, provided the later return is within the 4-year time limit\nthe 4-year time limit does not apply to deliberate errors",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c22",
+      "number": "4.8",
+      "text": "4.8 When to correct errors\nAs soon as you find an error, record it in your VAT records for correction.\nYou may find it useful to keep a separate record in your current VAT account that you can update if you discover errors. You should:\nshow the date you discover the error\nshow the period in which the error occurred\nidentify any related documentation\nidentify whether the error was output or input tax related\nThe record will help you decide whether method 1 or method 2 is the appropriate method to use when correcting errors. You should normally wait until the end of the current accounting period before making this decision. However, if an individual error is so large that the 1% box 6 test or £50,000 limit referred to in section 4.4 will be breached, you must immediately make an error correction notification to HMRC, using method 2.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c23",
+      "number": "4.9",
+      "text": "4.9 If you do not correct VAT errors and HMRC finds them\nIf we find underdeclared VAT on your returns, we'll assess for the tax due and may charge you interest. To avoid a penalty, you must disclose the full details of any errors before we begin to make enquiries into your VAT affairs.\nEnquiries normally begin when we make an appointment to inspect your records. We'll accept disclosures for penalty purposes after this point, unless we have reason to believe that you already knew about the errors, and only disclosed them because of our enquiries.\nYou should make an error correction by following the procedures in sections 4.3 and 4.4.\nYou can find further information:\nin VAT Notice 700\nin Code of Practice 9: where HMRC suspects fraud (COP9) .\nRead section 4.1 for information about penalties for errors in a VAT Return.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c24",
+      "number": "4.10",
+      "text": "4.10 Correcting errors that have little effect on the net VAT that you declared\nThere may be times when large output and input tax errors have a small or no effect on the net VAT due on returns. If the net value of errors you've found on previous VAT Returns is within the limit shown in section 4.2, you can choose either method 1 or 2 (described in paragraphs 4.3 and 4.4) to correct the errors. For us to consider any reduction to a penalty, you must tell us if you've made a careless or deliberate error in individual VAT Return declarations, no matter the size or value.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c25",
+      "number": "4.11",
+      "text": "4.11 Adjustments that are not errors\nAdjustments you need to make as part of the normal operation of VAT accounting are not errors, and are covered by other VAT accounting provisions. This is as long as:\nthey're accurate\nyou make them at the right time\nThese accounting adjustments include:\nretail scheme annual adjustments, or other adjustments required when a person stops using a particular retail scheme\nadjustments under the Capital Goods Scheme\nan approved estimation procedure\npartial exemption adjustments\npartial exemption clawback and payback adjustments\nexports and supplies of goods within the European Commission\nissuing or receiving credit and debit notes\nclaims for bad debt relief\npre-registration and post deregistration expenses\nadjustments for valid prompt payment discounts\nIf the original accounting adjustment was incorrect, or made at the wrong time, you'll need to make error corrections in the normal way.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c26",
+      "number": "5",
+      "text": "5. How to claim a refund",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c27",
+      "number": "5.1",
+      "text": "5.1 Accounting for output tax that was not due\nIf you've accounted for output tax to HMRC that was not due and this was within the last 4 years, depending on the amount (read section 4.2) you can either:\nadjust your return for the period in which you discover the over declaration\nclaim a refund by making an error correction notification\nYou should correct all other known errors at the same time.\nRead section 4 for information about both methods and how the 4-year time limit works. We will not pay a claim which would result in your unjust enrichment. This is where you've:\npassed the mistaken VAT charge on to your customer who bore the burden of the mistaken charge but are unable, or do not intend, to pass on to them any repayment resulting from the claim\nnot suffered any loss or damage by charging a higher price than you needed to\nRead further information about unjust enrichment and the arrangements for reimbursing customers in section 9.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c28",
+      "number": "5.2",
+      "text": "5.2 If you've been charged output tax incorrectly\nIf you think you've been wrongly charged an amount as VAT by your supplier, this is a commercial matter. You should seek a refund from your supplier. If you overpaid your supplier and your supplier accounted to HMRC for a corresponding amount, they can make a refund claim to HMRC in order to reimburse you. Claims to HMRC by suppliers for amounts overpaid as VAT are limited to a 4-year period. Read section 4.7 for more information on the time limit for correcting errors.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c29",
+      "number": "6",
+      "text": "6. Not claiming enough input tax on your previous returns",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c30",
+      "number": "6.1",
+      "text": "6.1 Claiming input tax\nYou can claim input tax after you have both:\nincurred the input tax\nreceived the associated VAT invoice\nIf you could not claim input tax in any tax period because you did not hold the VAT invoice at the time, you can claim it in a later period on your VAT return. This must be within the 4-year time limit described in section 4.7.\nIf you had the necessary evidence in the tax period but did not claim, then that return is in error.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c31",
+      "number": "7",
+      "text": "7. What happens after you make an error correction notification",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c32",
+      "number": "7.1",
+      "text": "7.1 When we may contact you\nWe may need to contact you to clarify the details of your notification before we process it. In some cases it may be necessary to visit you to verify it. We'll agree a date and time for the visit with you.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c33",
+      "number": "7.2",
+      "text": "7.2 How we'll notify you\nOnce we've processed your error correction, we'll send you a notice confirming the amount and any interest calculated on it. We'll also send a statement showing the current balance payable to us (including any interest), or repayable to you.\nIf your correction generated a repayment that is subject to the unjust enrichment provisions detailed in section 9, we'll not send you these documents, but will write to you to tell you.\nIf you do not hear from us within 40 working days, contact the VAT Error Correction Team using the contact details in section 4.6 to make sure they've received your error correction notification.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c34",
+      "number": "7.3",
+      "text": "7.3 Payments or repayments of amounts\nIf we've notified you in line with section 7.2 and the statement shows a current balance payable to us, it will include details of ways to pay .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c35",
+      "number": "7.4",
+      "text": "7.4 How we'll pay net amounts due to you\nIf we've notified you in line with section 7.2 and the statement shows a current balance payable to you, it will include details of how we'll make the payment.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c36",
+      "number": "8",
+      "text": "8. If you disagree with a decision or ruling",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c37",
+      "number": "8.1",
+      "text": "8.1 How to make a claim if you disagree with our decision\nOnce we've given you a decision or ruling concerning your VAT liabilities, we'll normally reject any claim from you which challenges our decision or ruling.\nIf your claim is formally rejected you can apply for a review of our decision. You have 30 days to apply.\nIf you do not want a review, or if you do not agree with the result of the review, you can appeal to the First-tier Tribunal to decide the matter.\nIf you've made a valid claim and appeal, and our decision is overturned, you'll be entitled to a refund.\nIf you do not appeal, any future claim will be:\na new claim\nsubject to the time limits in section 4.7",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c38",
+      "number": "8.2",
+      "text": "8.2 Further information on reviews and appeals\nFind out how to disagree with a tax decision or penalty .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c39",
+      "number": "9",
+      "text": "9. Unjust enrichment and the reimbursement scheme",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c40",
+      "number": "9.1",
+      "text": "9.1 What unjust enrichment is\nFor tax purposes, unjust enrichment is when someone benefits from a tax refund, but their customer bore the cost for the amount of tax wrongly charged.\nWe may refuse a claim for over-declared output tax if we find that you've passed the economic burden on to your customer.\nWe will not refuse a claim on the grounds of unjust enrichment, if you both:\nagree to reimburse your customer\ncan meet the conditions of HMRC's reimbursement scheme\nFor this purpose, a customer includes everyone you've made sales to, whether they're registered for VAT or not.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c41",
+      "number": "9.2",
+      "text": "9.2 HMRC's reimbursement scheme\nTo meet the conditions of the reimbursement scheme, you must:\nsign an undertaking in the format set out in section 10 of this notice - you cannot amend this once you've signed it\nrefund all of your customers within 90 days\nrepay any residual amounts not returned to your customers after 90 days to HMRC within 14 days (we will not send reminders) - if you fail to do this we'll assess for the residue\npass any interest paid with the refunds to your customers - this is subject to the same terms and conditions as the refund\nYou cannot use the reimbursement scheme if your customer is VAT registered and recovered the overcharged VAT as input tax.\nYou must also keep the following records, the:\nnames and addresses of the customers you intend to reimburse\ntotal amount of money paid to each of your customers\namount of interest, if applicable, paid to each of your customers\ndate you refunded the money\nYou must not take out of the refund any costs you incur in administering the scheme. If you do, we'll normally assess you.\nYou can still use the scheme even if you're no longer registered for VAT .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c42",
+      "number": "9.2",
+      "text": "You'll be subject to the same terms and conditions as VAT -registered businesses.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c43",
+      "number": "9.3",
+      "text": "9.3 Repaying interest to you\nIf you're due a repayment, you may also receive interest. Read more about repayment interest on VAT credits or overpayments .\nIf we pay interest, this will be subject to the same terms and conditions as money refunded under the scheme. You must pass this on to your customers in full.\nYou must pay back any interest that you've been unable to pass on to your customers within the specified time limit of 14 days.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c44",
+      "number": "9.4",
+      "text": "9.4 If you do not wish to use the reimbursement scheme\nIf you agree that you would be unjustly enriched but do not want to, or cannot refund your customers (for example, if you cannot identify them), then you cannot get a refund from us.\nThe existence of the scheme does not affect your right to claim that you would not be unjustly enriched, or appeal to the tribunal if we reject your claim.\nIf the tribunal finds in our favour you can still use the scheme.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c45",
+      "number": "10",
+      "text": "10. Undertaking for the reimbursement scheme\nIn relation to a claim for £(insert amount) made on (insert date) relating to prescribed accounting period(s) (insert accounting period(s)) made under section 80 VATA 1994. In accordance with the terms of section 80A VATA 1994 and regulations 43A to 43G of the Value Added Tax Act Regulations 1995, Part VA Reimbursement Arrangements (Statutory Instrument 1995/2518), I agree to comply with the following reimbursement arrangements.\n'I, the undersigned, can identify the names and addresses of consumers whom I intend to reimburse. I will reimburse those persons, in cash or by cheque, all of the amount credited by HMRC under section 80(1) or 80(1A) of the VAT Act 1994, together with any associated interest, without any deduction, for whatever purpose, within 90 days of receiving the credit and I understand that I cannot use the credit for any other purpose.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c46",
+      "number": "10",
+      "text": "Furthermore, where some or all of the credited amount to be reimbursed has been paid or repaid to me and I have not reimbursed some or all of it to consumers, I will, without reminder, notify HMRC and return the balance together with any associated interest to HMRC within 14 days of the 90 days expiring. Where the credited amount has not been paid or repaid to me, and I have not reimbursed some or all of it to consumers, I will notify HMRC of that amount of credit and associated interest I have not reimbursed to consumers within 14 days of the 90 days expiring. I will keep the necessary records as set out in the Regulations and I will comply with any notice given to me by HMRC about producing the records I am required to keep.'\nSignature....................................................................................................\nPosition in business.......................................................................................\nName.........................................................................................................",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c47",
+      "number": "10",
+      "text": "Address......................................................................................................\n..................................................................................................................\n................................................................................................................\nVAT Registration Number..............................................................................\nYour rights and obligations\nRead the HMRC Charter to find out what you can expect from HMRC and what we expect from you.\nHelp us improve this notice\nIf you have any feedback about this notice, email: customerexperience.indirecttaxes@hmrc.gov.uk .\nYou'll need to include the full title of this notice. Do not include any personal or financial information like your VAT number.\nIf you need general help with this notice or have another VAT question contact the VAT helpline or make a VAT enquiry online .\nPutting things right\nIf you're unhappy with HMRC's service, contact the person or office you've been dealing with and they'll try to put things right.\nIf you're still unhappy, find out how to complain to HMRC .",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c48",
+      "number": "10",
+      "text": "How HMRC uses your information\nFind out how HMRC uses the information we hold about you.",
+      "tags": [],
+      "annotated": false
+    }
+  ]
+}

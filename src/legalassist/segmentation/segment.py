@@ -20,13 +20,25 @@ _CONNECTOR_GUARD_RE = re.compile(
 
 # Line-start clause marker patterns
 _NAMED_RE = re.compile(
-    r"^(?P<label>(?:Clause|Section|Article)\s+(?:\d+(?:\.\d+)*|[IVXLCDM]+))"
+    r"^(?P<label>(?:Clause|Section|Article|Part)\s+(?:\d+(?:\.\d+)*|[IVXLCDM]+|[A-Z]))"
     r"(?P<sep>\s*[:.\-]|\s+|$)",
     re.IGNORECASE,
 )
 _DECIMAL_TOP_RE = re.compile(r"^(?P<num>\d{1,3})\.(?=[ \t]+|$)")
 _DECIMAL_SUB_RE = re.compile(r"^(?P<num>\d{1,3}(?:\.\d{1,3})+)\.?(?=[ \t]+|$)")
+_BARE_INT_HEADING_RE = re.compile(r"^(?P<num>\d{1,2})[ \t]+(?P<title>[A-Z][A-Za-z][^\n]{2,75})$")
+_ROMAN_HEADING_RE = re.compile(r"^(?P<roman>[IVXLCDM]{1,5})\.\s+(?P<title>[A-Z][^\n]{1,75})$")
+_ALPHA_HEADING_RE = re.compile(r"^(?P<letter>[A-Z])\.\s+(?P<title>[A-Z][^\n]{1,75})$")
 _PAREN_RE = re.compile(r"^\((?P<inner>[a-z]{1,5})\)(?=[ \t]+|$)")
+
+_NON_HEADING_CAPS_WORDS: frozenset[str] = frozenset(
+    {"AND", "OR", "TO", "OF", "IN", "BY", "FOR", "AT", "ON", "THE"}
+)
+_MONTH_OR_ADDRESS_SUFFIX_RE = re.compile(
+    r"^(?:January|February|March|April|May|June|July|August|September|October|November|December)\b|"
+    r"\b(?:Street|St|Road|Rd|Avenue|Ave|Drive|Dr|Lane|Ln|Boulevard|Blvd|Floor)\.?$",
+    re.IGNORECASE,
+)
 
 _ROMAN_ONLY_RE = re.compile(
     r"^(?:ii|iii|iv|vi|vii|viii|ix|xi|xii|xiii|xiv|xv)$"
@@ -98,6 +110,8 @@ def _is_all_caps_heading(line: str) -> bool:
         return False
     if not all(ch.isupper() for ch in alpha_chars):
         return False
+    if len(words) == 1 and words[0] in _NON_HEADING_CAPS_WORDS:
+        return False
     # Avoid treating short acronyms or currency codes alone as headings unless 2+ letters.
     return any(sum(1 for c in w if c.isalpha()) >= 2 for w in words)
 
@@ -159,7 +173,60 @@ def _detect_line_marker(line: str, line_start: int, line_end: int) -> _RawMarker
                 heading=None,
             )
 
-    # 4. Parenthesized letter or roman numeral: (a), (i)
+    # 4. Roman numeral heading ("I. Purpose"), Capital-letter heading ("A. Definitions"),
+    #    or standalone un-dotted heading ("1 Date of agreement")
+    m_roman = _ROMAN_HEADING_RE.match(stripped)
+    if m_roman and not stripped.endswith("."):
+        roman = m_roman.group("roman")
+        title = m_roman.group("title").strip()
+        if not re.search(r"\b(?:II|III|IV|V|VI|VII|VIII|IX|X)\.\s", title):
+            return _RawMarker(
+                start=marker_start,
+                line_end=line_end,
+                kind="named",
+                raw_token=roman,
+                depth=0,
+                number=roman,
+                heading=title,
+            )
+
+    m_alpha_h = _ALPHA_HEADING_RE.match(stripped)
+    if m_alpha_h and not stripped.endswith("."):
+        letter = m_alpha_h.group("letter")
+        title = m_alpha_h.group("title").strip()
+        first_tok = title.split()[0].lower() if title else ""
+        if first_tok not in {"no.", "st.", "mr.", "ms.", "mrs.", "dr.", "art.", "sec.", "vol."} and not re.search(r"\b[B-Z]\.\s", title):
+            return _RawMarker(
+                start=marker_start,
+                line_end=line_end,
+                kind="named",
+                raw_token=letter,
+                depth=0,
+                number=letter,
+                heading=title,
+            )
+
+    m_bare = _BARE_INT_HEADING_RE.match(stripped)
+    if m_bare and not stripped.endswith((".", "?", "!")):
+        num = m_bare.group("num")
+        title = m_bare.group("title").strip()
+        if (
+            1 <= int(num) <= 60
+            and not _UNIT_GUARD_RE.match(title)
+            and not _MONTH_OR_ADDRESS_SUFFIX_RE.search(title)
+            and len(title.split()) <= 12
+        ):
+            return _RawMarker(
+                start=marker_start,
+                line_end=line_end,
+                kind="decimal",
+                raw_token=num,
+                depth=1,
+                number=num,
+                heading=title,
+            )
+
+    # 5. Parenthesized letter or roman numeral: (a), (i)
     m_paren = _PAREN_RE.match(stripped)
     if m_paren:
         inner = m_paren.group("inner")
@@ -269,14 +336,18 @@ def _extract_heading(block_text: str, marker: _RawMarker) -> str | None:
 
     first_line = lines[0]
     if marker.kind == "named":
+        if marker.heading:
+            return marker.heading
         body_on_first = re.sub(
-            r"^(?:Clause|Section|Article)\s+(?:\d+(?:\.\d+)*|[IVXLCDM]+)\s*[:.\-]?\s*",
+            r"^(?:(?:Clause|Section|Article|Part)\s+(?:\d+(?:\.\d+)*|[IVXLCDM]+|[A-Z])|(?:[IVXLCDM]+|[A-Z])\.)\s*[:.\-]?\s*",
             "",
             first_line,
             count=1,
             flags=re.IGNORECASE,
         ).strip()
     elif marker.kind == "decimal":
+        if marker.heading:
+            return marker.heading
         body_on_first = re.sub(
             r"^\d{1,3}(?:\.\d{1,3})*\.?\s*", "", first_line, count=1
         ).strip()
@@ -348,7 +419,50 @@ def _split_span_sentences(text: str, start: int, end: int, max_chars: int) -> li
             chunks.append((cur_start, cur_end))
             cur_start, cur_end = s_start, s_end
     chunks.append((cur_start, cur_end))
-    return chunks
+
+    # Sub-split any single sentence/block still exceeding max_chars by line, then whitespace.
+    bounded: list[tuple[int, int]] = []
+    for ch_s, ch_e in chunks:
+        if ch_e - ch_s <= max_chars:
+            bounded.append((ch_s, ch_e))
+            continue
+        sub = text[ch_s:ch_e]
+        line_spans: list[tuple[int, int]] = []
+        pos = 0
+        for ln in sub.splitlines(keepends=True):
+            ls, le = _trim_span(text, ch_s + pos, ch_s + pos + len(ln))
+            if ls < le:
+                line_spans.append((ls, le))
+            pos += len(ln)
+        if not line_spans:
+            line_spans = [(ch_s, ch_e)]
+
+        grp_s, grp_e = line_spans[0]
+        for ls, le in line_spans[1:]:
+            if le - grp_s <= max_chars:
+                grp_e = le
+            else:
+                bounded.append((grp_s, grp_e))
+                grp_s, grp_e = ls, le
+        bounded.append((grp_s, grp_e))
+
+    final_chunks: list[tuple[int, int]] = []
+    for bs, be in bounded:
+        cur = bs
+        while be - cur > max_chars:
+            cut = text.rfind(" ", cur, cur + max_chars + 1)
+            if cut <= cur:
+                cut = cur + max_chars
+            s, e = _trim_span(text, cur, cut)
+            if s < e:
+                final_chunks.append((s, e))
+            cur = cut
+            while cur < be and text[cur].isspace():
+                cur += 1
+        s, e = _trim_span(text, cur, be)
+        if s < e:
+            final_chunks.append((s, e))
+    return final_chunks
 
 
 def _trim_span(text: str, start: int, end: int) -> tuple[int, int]:
@@ -421,27 +535,68 @@ def segment_clauses(text: str) -> list[Clause]:
             raw_markers.append(marker)
         offset += len(line)
 
+    # Merge consecutive wrapped ALL-CAPS heading lines separated by a single newline.
+    merged_markers: list[_RawMarker] = []
+    for marker in raw_markers:
+        if (
+            merged_markers
+            and merged_markers[-1].kind == "heading"
+            and marker.kind == "heading"
+        ):
+            gap = text[merged_markers[-1].line_end : marker.start]
+            if not gap.strip() and gap.count("\n") <= 1:
+                prev = merged_markers[-1]
+                combined = f"{prev.heading} {marker.heading}".strip()
+                merged_markers[-1] = _RawMarker(
+                    start=prev.start,
+                    line_end=marker.line_end,
+                    kind="heading",
+                    raw_token=combined,
+                    depth=0,
+                    number=None,
+                    heading=combined,
+                )
+                continue
+        merged_markers.append(marker)
+
     # Filter out ALL-CAPS headings that have no body text before the next marker
     # (e.g., document titles sitting immediately above Clause 1).
     filtered_markers: list[_RawMarker] = []
-    for i, marker in enumerate(raw_markers):
+    for i, marker in enumerate(merged_markers):
         if marker.kind == "heading":
-            next_start = raw_markers[i + 1].start if i + 1 < len(raw_markers) else len(text)
+            next_start = merged_markers[i + 1].start if i + 1 < len(merged_markers) else len(text)
             between = text[marker.line_end : next_start].strip()
             if not between:
                 continue
         filtered_markers.append(marker)
 
     resolved = _resolve_hierarchy(filtered_markers)
-    if not resolved:
+    if not resolved or (len(resolved) == 1 and resolved[0].kind == "heading"):
         return _paragraph_fallback(text)
 
     clauses: list[Clause] = []
     clause_idx = 1
+
+    # Preserve substantial introductory prose preceding the first detected marker.
+    first_start = resolved[0].start
+    if first_start > 0 and len(text[:first_start].strip()) >= 200:
+        for pre_clause in _paragraph_fallback(text[:first_start]):
+            clauses.append(
+                Clause(
+                    id=f"c{clause_idx}",
+                    number=pre_clause.number,
+                    heading=pre_clause.heading,
+                    text=pre_clause.text,
+                    start=pre_clause.start,
+                    end=pre_clause.end,
+                )
+            )
+            clause_idx += 1
+
     for i, marker in enumerate(resolved):
         raw_end = resolved[i + 1].start if i + 1 < len(resolved) else len(text)
         b_start, b_end = _trim_span(text, marker.start, raw_end)
-        if b_start >= b_end:
+        if b_start >= b_end or not any(ch.isalpha() for ch in text[b_start:b_end]):
             continue
 
         heading = _extract_heading(text[b_start:b_end], marker)

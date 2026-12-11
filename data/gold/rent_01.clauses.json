@@ -1,0 +1,209 @@
+{
+  "doc_id": "rent_01",
+  "doc_type": "rental_agreement",
+  "clauses": [
+    {
+      "id": "c1",
+      "number": null,
+      "text": "This Agreement is made on __AGREEMENT_DATE__ at __CITY__, India.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c2",
+      "number": null,
+      "text": "Between",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c3",
+      "number": null,
+      "text": "LANDLORD (First Party)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c4",
+      "number": null,
+      "text": "Name: __LANDLORD_NAME__\nAddress: __LANDLORD_ADDRESS__\nPhone: __LANDLORD_PHONE__",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c5",
+      "number": null,
+      "text": "(Hereinafter referred to as \"Landlord\" or \"First Party\", which expression shall, unless repugnant to the context or meaning thereof, mean and include his/her heirs, executors, administrators, legal representatives, and assigns)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c6",
+      "number": null,
+      "text": "AND",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c7",
+      "number": null,
+      "text": "TENANT (Second Party)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c8",
+      "number": null,
+      "text": "Name: __TENANT_NAME__\nBusiness Name: __TENANT_BUSINESS_NAME__ (if applicable)\nAddress: __TENANT_ADDRESS__\nPhone: __TENANT_PHONE__",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c9",
+      "number": null,
+      "text": "(Hereinafter referred to as \"Tenant\" or \"Second Party\", which expression shall, unless repugnant to the context or meaning thereof, mean and include his/her heirs, executors, administrators, legal representatives, successors, and assigns)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c10",
+      "number": null,
+      "text": "Recitals",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c11",
+      "number": null,
+      "text": "WHEREAS the Landlord is the lawful owner and in possession of the property described below and is desirous of renting out the said property for commercial use;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c12",
+      "number": null,
+      "text": "AND WHEREAS the Tenant is desirous of taking the said property on rent for the purpose of conducting lawful business activities as described in this Agreement;",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c13",
+      "number": null,
+      "text": "NOW THEREFORE in consideration of the mutual covenants, terms, and conditions set forth in this Agreement, both parties agree as follows:",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c14",
+      "number": "1",
+      "text": "1. Property Description\n\nThe Landlord agrees to rent out the following property to the Tenant:\n\nProperty Address:",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c15",
+      "number": null,
+      "text": "__PROPERTY_ADDRESS__\n\nFloor: __PROPERTY_FLOOR__ (if applicable)\n\nArea: Approximately __PROPERTY_AREA_SQFT__ square feet (if applicable)\n\nProperty Type: Commercial office/retail space suitable for small business use\n\n(Hereinafter referred to as \"the Property\")",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c16",
+      "number": "2",
+      "text": "2. Lease Period\n\nStart Date: __LEASE_START_DATE__\n\nEnd Date: __LEASE_END_DATE__\n\nTotal Duration: 11 months (to avoid mandatory registration requirements)\n\nThe tenancy shall commence on the Start Date and shall continue for a period of 11 months, ending on the End Date, unless terminated earlier in accordance with the terms of this Agreement.\n\nNote: This agreement is for 11 months to avoid the requirement of mandatory registration under the Registration Act, 1908. Agreements exceeding 11 months typically require registration with the Sub-Registrar office.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c17",
+      "number": "3",
+      "text": "3. Rent and Payment Terms\n\nMonthly Rent: ₹__MONTHLY_RENT__\n\nPayment Due Date: __RENT_DUE_DATE__ of each month\n\nPayment Method: Bank transfer, cheque, or cash (as mutually agreed)\n\nFirst Rent Payment: The first month's rent shall be paid on or before the Start Date.\n\nLate Payment\n\nIf the Tenant fails to pay the rent by the due date, a grace period of 5 days shall be allowed. After the grace period, the Tenant shall pay a late payment penalty of 2% of the monthly rent for each week of delay.\n\nRent Receipt\n\nThe Landlord shall provide a receipt for each rent payment made by the Tenant.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c18",
+      "number": "4",
+      "text": "4. Security Deposit\n\nSecurity Deposit Amount: ₹__SECURITY_DEPOSIT__ (typically 2-3 months' rent)\n\nThe Security Deposit shall be paid by the Tenant to the Landlord at the time of execution of this Agreement. This deposit serves as security for:\n- Any damage to the Property beyond normal wear and tear\n- Unpaid rent or utilities\n- Breach of any terms of this Agreement\n\nRefund of Security Deposit\n\nUpon termination of this Agreement and vacation of the Property, the Landlord shall refund the Security Deposit to the Tenant within 30 days, after deducting any amounts due for:\n- Rent arrears\n- Utility bills\n- Damages to the Property (beyond normal wear and tear)\n\nThe Security Deposit shall not be adjusted against the last month's rent without mutual written consent.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c19",
+      "number": "5",
+      "text": "5. Permitted Use\n\nThe Tenant shall use the Property exclusively for the following business purpose:\n\nBusiness Purpose: __BUSINESS_PURPOSE__\n\nThe Tenant shall:\n- Conduct lawful business activities only\n- Obtain all necessary licenses and permits for the business\n- Comply with local municipal laws, building bye-laws, and Shop and Establishment Act regulations\n- Not use the Property for any illegal, immoral, or hazardous activities\n- Not cause nuisance to neighbors or other occupants of the building",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c20",
+      "number": "6",
+      "text": "6. Utilities and Services\n\nTenant's Responsibility\n\nThe Tenant shall be responsible for payment of the following utilities and services:\n- Electricity charges (separate meter or as per consumption)\n- Water charges (if separately metered or as per building rules)\n- Internet and telecommunication services\n- Cleaning and housekeeping of the rented premises\n\nLandlord's Responsibility\n\nThe Landlord shall ensure:\n- Availability of basic utilities (electricity, water connections)\n- Proper functioning of common amenities (if applicable)\n- Building maintenance charges (unless otherwise agreed)",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c21",
+      "number": "7",
+      "text": "7. Maintenance and Repairs\n\nTenant's Responsibilities\n\nThe Tenant shall:\n- Keep the Property clean and in good condition\n- Perform routine maintenance and minor repairs\n- Maintain interior fixtures, fittings, and furnishings\n- Report any major defects or damages to the Landlord promptly\n- Hand over the Property in the same condition as received (subject to normal wear and tear)\n\nLandlord's Responsibilities\n\nThe Landlord shall:\n- Maintain the structural integrity of the Property (walls, roof, foundation)\n- Repair major defects in plumbing, electrical wiring, and sanitary installations\n- Ensure common areas (stairs, lifts, corridors) are maintained (if applicable)\n- Address issues that affect habitability of the Property\n\nAlterations\n\nThe Tenant shall not make any structural alterations, additions, or modifications to the Property without prior written consent of the Landlord. Minor non-structural changes (such as painting, installing removable fixtures) may be permitted with Landlord's consent.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c22",
+      "number": "8",
+      "text": "8. GST and Tax Obligations\n\nGST (Goods and Services Tax)\n\nNote: GST at 18% is applicable on commercial rent as per GST Act. However, for small rental agreements with individual landlords (not registered businesses), GST may not be charged if the Landlord is not GST-registered.\n\n- If the Landlord is GST-registered, the rent quoted is exclusive/inclusive (specify) of GST, and the Landlord shall issue GST-compliant invoices.\n- If the Landlord is not GST-registered, no GST shall be charged.\n\nTDS (Tax Deducted at Source)\n\nNote: As per Section 194-IB of the Income Tax Act, if the annual rent exceeds ₹2,40,000 (₹20,000/month), the Tenant is required to deduct TDS at 10% and deposit it with the Income Tax Department.\n\n- At the rent of ₹__MONTHLY_RENT__/month, if the annual rent equals or exceeds ₹2,40,000, the Tenant may need to deduct TDS.\n- If TDS is applicable, the Tenant shall provide TDS certificates (Form 16C) to the Landlord.\n- The Landlord's PAN is not mandatorily required for this agreement, but may be needed for TDS compliance if applicable.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c23",
+      "number": "9",
+      "text": "9. Termination and Notice Period\n\nTermination by Either Party\n\nEither party may terminate this Agreement by providing written notice of __NOTICE_PERIOD__ days to the other party.\n\nEarly Termination\n\n- This Agreement may be terminated before the End Date by mutual written consent of both parties.\n- In case of breach of any material terms of this Agreement by either party, the non-breaching party may terminate the Agreement with immediate effect after providing written notice.\n\nVacation of Property\n\nUpon termination, the Tenant shall:\n- Vacate the Property on or before the termination date\n- Remove all belongings and restore the Property to its original condition (normal wear and tear excepted)\n- Clear all pending rent, utility bills, and other dues\n- Hand over all keys and access devices to the Landlord",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c24",
+      "number": "10",
+      "text": "10. Force Majeure\n\nIn the event of force majeure circumstances (including but not limited to natural disasters, pandemics, government lockdowns, civil unrest, war, or any other event beyond the reasonable control of either party), both parties shall discuss in good faith:\n- Temporary suspension or reduction of rent\n- Extension of the Agreement period\n- Early termination without penalties\n\nNeither party shall be held liable for failure to perform obligations under this Agreement due to force majeure events.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c25",
+      "number": "11",
+      "text": "11. Dispute Resolution\n\nAmicable Settlement\n\nIn case of any dispute, claim, or disagreement arising out of or relating to this Agreement, both parties shall first attempt to resolve the matter amicably through mutual discussion and negotiation.\n\nLegal Jurisdiction\n\nIf the dispute cannot be resolved amicably, it shall be subject to the exclusive jurisdiction of the courts in __CITY__, India.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c26",
+      "number": "12",
+      "text": "12. Stamp Duty and Registration\n\nStamp Duty\n\nThis Agreement shall be executed on appropriate stamp paper as per the stamp duty rates applicable in the state where the Property is located. The cost of stamp duty shall be borne by both parties equally (or as mutually agreed).\n\nNote: Stamp duty rates vary by state (typically 0.25% to 4% of total rent for 11-month agreements). Please verify the applicable rate for your state.\n\nRegistration\n\nAs this is an 11-month agreement, registration with the Sub-Registrar is generally not mandatory in most states. However, parties may choose to register this Agreement voluntarily for additional legal validity.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c27",
+      "number": "13",
+      "text": "13. Miscellaneous Provisions\n\nEntire Agreement\n\nThis Agreement constitutes the entire understanding between the parties and supersedes all prior negotiations, representations, or agreements, whether written or oral.\n\nAmendments\n\nNo amendment, modification, or waiver of any provision of this Agreement shall be valid unless in writing and signed by both parties.\n\nSeverability\n\nIf any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.\n\nNotices\n\nAll notices under this Agreement shall be in writing and shall be deemed to have been duly given if delivered personally or sent by registered post to the addresses mentioned in this Agreement.\n\nBinding Effect\n\nThis Agreement shall be binding upon and inure to the benefit of the parties and their respective heirs, executors, administrators, legal representatives, successors, and permitted assigns.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c28",
+      "number": "14",
+      "text": "14. Additional Terms\n\n(Add any additional terms or special conditions agreed upon by both parties)\n\nExecution\n\nIN WITNESS WHEREOF, the parties have executed this Agreement on the date first written above.\n\nLandlord's Signature\n\nName: __LANDLORD_NAME__\n\nSignature: __________________________\n\nDate: __________________________\n\nTenant's Signature\n\nName: __TENANT_NAME__\n\nSignature: __________________________\n\nDate: __________________________\n\nWitnesses (Optional but Recommended)\n\nWitness 1\n\nName: __________________________\n\nAddress: __________________________\n\nSignature: __________________________\n\nDate: __________________________\n\nWitness 2\n\nName: __________________________\n\nAddress: __________________________\n\nSignature: __________________________\n\nDate: __________________________\n\nImportant Disclaimers\n\nThis template is designed for small startups and buddy businesses renting modest office spaces with rent ≤ ₹20,000/month.\n\nThis template is provided for informational purposes only and does not constitute legal advice.",
+      "tags": [],
+      "annotated": false
+    },
+    {
+      "id": "c29",
+      "number": "14",
+      "text": "While it has been designed to be legally adequate for simple commercial rentals, we strongly recommend:\n- Reviewing this agreement with a qualified lawyer if you have specific concerns\n- Verifying state-specific stamp duty rates and requirements\n- Ensuring compliance with local municipal laws and regulations\n- Understanding your GST and TDS obligations\n\nThis template is released under CC0-1.0 (Public Domain). You are free to use, modify, and distribute it without attribution.\n\nGenerated using the Rental Agreement Template",
+      "tags": [],
+      "annotated": false
+    }
+  ]
+}
